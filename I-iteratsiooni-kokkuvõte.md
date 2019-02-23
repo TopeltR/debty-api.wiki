@@ -1,0 +1,33 @@
+# I iteratsiooni kokkuvõte
+
+### Mis sai tehtud? 
+* Arenduskeskkond (server, CI/CD[Travis], DB) - Arenduskeskkond on põhimõtteliselt valmis. Serveriks võtsime esialgselt kasutusele GCP Computation engine aga seoses GCP firewalli probleemidega liikusime ümber teisele serverile. TÄna käib buildimine Travisega. 
+* Andmebaasi skeem ja tabelid - Skeem on olemas ning andmebaas töötab. 
+
+* Objektide loomine:
+  * Event: title, users, guestUsers, bills, created, closed @Ingmar
+  * Bill: title, description, users, guestUsers, buyer, sum, currency, billPayments @Liine
+  * BillPayment: user, sum @Liine
+  * Rakenduse sisevaate MVP peamise funktsionaalsusega 
+    * Pealeht @Rasmus
+    * Sisselogimine  @Rasmus -> @Ingmar
+    * Registeermine @Rasmus  -> @Liine
+    * Eventi loomine @Ingmar
+    * Billi loomine
+    * Eventi vaade @Ingmar -> @Liine
+    * Kasutajaprofiil @Liine
+    * Kõikide eventide vaade @Liine -> @Rasmus
+
+### Iga tiimiliikme roll ja tehtud töö
+Jagasime ülesandeid sõbralikult ning vastavalt suurusele. Kui vaadata seda, et ühe objekti loomiseks kulub minut ning mõne teise taski jaoks kulub tunde, siis üritasime siluda vastavalt töödele. 
+* Liine
+  * Tegeles backendi kallal
+  * Tegi registreerimislehe vaate, ühe ürituse vaate, kasutajaprofiili vaate
+* Ingmar
+  * Tegeles backendi kallal
+  * Tegi sisselogimise vaate, kodulehe vaate ja ürituse loomise vaate 
+* Rasmus
+  * Tegeles serveri poole ülesse seadmisega
+  * Tegi Travisega CI ning hetkel ei jõudnud teha CD, sest tuli keerukusi tulemüüriga
+  * Koostas andmebaasi skeemi ning kirjutas kokku schema sellele
+
