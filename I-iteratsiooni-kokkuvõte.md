@@ -13,10 +13,15 @@
     * Sisselogimine  @Rasmus -> @Ingmar
     * Registeermine @Rasmus  -> @Liine
     * Eventi loomine @Ingmar
-    * Billi loomine
     * Eventi vaade @Ingmar -> @Liine
     * Kasutajaprofiil @Liine
     * Kõikide eventide vaade @Liine -> @Rasmus
+
+### Mis jäi tegemata?
+* Eventi vaade poolik
+* Kõikide eventide vaade poolik
+* Billi loomine
+* Kasutajaprofiil
 
 ### Iga tiimiliikme roll ja tehtud töö
 Jagasime ülesandeid sõbralikult ning vastavalt suurusele. Kui vaadata seda, et ühe objekti loomiseks kulub minut ning mõne teise taski jaoks kulub tunde, siis üritasime siluda vastavalt töödele. 
@@ -35,3 +40,30 @@ Jagasime ülesandeid sõbralikult ning vastavalt suurusele. Kui vaadata seda, et
   * Tegi Travisega CI ning hetkel ei jõudnud teha CD, sest tuli keerukusi tulemüüriga
   * Koostas andmebaasi skeemi ning kirjutas kokku schema sellele
 
+### II iteratsiooni plaan
+* DevOps
+
+  * CI/CD - Continuous integration and continuous delivery
+  * Domeen seadistada (debty.ga)
+* Back end:
+
+  * Algoritm optimiseerimiseks: jaotab, kes kellele maksab võla. Toimub ka võlgade optimeerimine ühe Eventi siseselt, mis tähendab, et kui näiteks Ingmar on võlgu Liinele 5 euri ja Liine on võlgu Rasmusele 6 euri, siis optimeerimise tulemusel on Ingmar võlgu Rasmusele 5 eurot ja Liine 1 euro.
+  * Eventi üleminek Debt objektidele.
+  * Debt-ide sidumine Evendiga
+  * Võlgade aktsepteerimine / äraütlemine - kui kasutajale tekib võlg, siis peab ta selle aktsepteerima või sellest äraütlema
+* Front end:
+
+  * Pangakonto lisamine pärast registreerumist
+  * Implementeerida ürituse või võla nimetuse järgi otsimine
+  * Kõikide debtide vaade
+  * Ühe debti vaade
+  * Debti aktsepteerimine või äraütlemine (linnuke või x)
+  * Eventi vaate lõpetamine
+    * Inimeste lisamine / kustutamine
+    * Billide lisamine / muutmine / kustutamine (popup / modal)
+  * Kasutajaprofiil
+    * Kasutajaandmete muutmine
+      * Parool
+      * Nimi
+      * Pangakonto
+  * Võlad, võlgade maksmine ehk pangalingid
