@@ -1,0 +1,32 @@
+## I iteratsioon
+* Arenduskeskkond (server, CI/CD[Travis], DB) - Loome eraldi statingu keskkonna, mis hakkab Githubi repost võtma pushe ning jooksutab testid ja peale seda deployb @Rasmus
+* Andmebaasi skeem ja tabelid - alguses arendame projekti membased andmebaasi peale, kuni paneme stagingusse püsti andmebaasi. @Rasmus
+* Kasutaja tegemine: email, password, firstName, lastName, bankAccount, bankAccountName @Ingmar
+* Registreerumine @Liine
+* Sisselogimine: autentimine @Liine
+* Objektide loomine:
+  * Event: title, users, guestUsers, bills, created, closed @Ingmar
+  * Bill: title, description, users, guestUsers, buyer, sum, currency, billPayments @Liine
+  * BillPayment: user, sum @Liine
+* Rakenduse sisevaate MVP peamise funktsionaalsusega 
+  * Pealeht @Rasmus
+  * Sisselogimine  @Rasmus
+  * Registeermine @Rasmus
+  * Eventi loomine @Ingmar
+  * Billi loomine
+* Eventi vaade @Ingmar
+* Kasutajaprofiil @Liine
+* Kõikide eventide vaade @Liine
+
+## II iteratsioon
+* Algoritm optimiseerimiseks: jaotab, kes kellele maksab ja tekitab Debt objektid. Toimub ka võlgade optimeerimine ühe Eventi siseselt, mis tähendab, et kui näiteks Ingmar on võlgu Liinele 5 euri ja Liine on võlgu Rasmusele 6 euri, siis optimeerimise tulemusel on Ingmar võlgu Rasmusele 5 eurot ja Liine 1 euro. @Liine
+* Debt - sum, currency, payer, receiver. @Ingmar
+* Google liidestamine ja sellega sisselogimine
+* Rakenduse sisevaate täiustamine, disainimine ja ilusaks tegemine
+* Debtide vaade ja nende haldamine
+* Võlad, võlgade maksmine ehk pangalingid
+
+## III iteratsioon
+* Globaalne optimeerimine @Liine
+* Pakume võimalust optimeerida võlgu globaalselt kõigi kasutajate ja võlgade vahel
+
