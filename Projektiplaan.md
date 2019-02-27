@@ -20,9 +20,6 @@
 
 ## II iteratsioon
 * Algoritm optimiseerimiseks: jaotab, kes kellele maksab ja tekitab Debt objektid. Toimub ka võlgade optimeerimine ühe Eventi siseselt, mis tähendab, et kui näiteks Ingmar on võlgu Liinele 5 euri ja Liine on võlgu Rasmusele 6 euri, siis optimeerimise tulemusel on Ingmar võlgu Rasmusele 5 eurot ja Liine 1 euro. @Liine
-* Debt - sum, currency, payer, receiver. @Ingmar
-* Google liidestamine ja sellega sisselogimine
-* Rakenduse sisevaate täiustamine, disainimine ja ilusaks tegemine
 * Frontend:
   * Kõikide debtide vaade
   * Ühe debti vaade
@@ -34,6 +31,7 @@
 * Võlad, võlgade maksmine ehk pangalingid
 
 ## III iteratsioon
+* Google liidestamine ja sellega sisselogimine
 * Globaalne optimeerimine @Liine
 * Pakume võimalust optimeerida võlgu globaalselt kõigi kasutajate ja võlgade vahel
 
