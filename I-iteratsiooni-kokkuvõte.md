@@ -35,9 +35,11 @@ Jagasime ülesandeid sõbralikult ning vastavalt suurusele. Kui vaadata seda, et
   * Vue projekti, axiose konfigureerimine (cookiede salvestamine ja kaasasaatmine päringuga)
   * Tegi sisselogimise vaate, kodulehe vaate ja ürituse loomise vaate  
 * Rasmus
+  * Tegeles kõikide eventide lehe loomisega
   * Tegeles serveri poole ülesse seadmisega
   * Tegi Travisega CI ning hetkel ei jõudnud teha CD, sest tuli keerukusi tulemüüriga
   * Koostas andmebaasi skeemi ning kirjutas kokku schema sellele
+  * Tegeles mälus oleva andmebaasi ümber tõstmisega remotes asuva andmebaasi peale. 
 
 ### II iteratsiooni plaan
 * DevOps
