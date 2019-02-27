@@ -1,7 +1,7 @@
 # I iteratsiooni kokkuvõte
 
 ### Mis sai tehtud? 
-* Arenduskeskkond (server, CI/CD[Travis], DB) - Arenduskeskkond on põhimõtteliselt valmis. Serveriks võtsime esialgselt kasutusele GCP Computation engine aga seoses GCP firewalli probleemidega liikusime ümber teisele serverile. TÄna käib buildimine Travisega. 
+* Arenduskeskkond (server, CI/CD[Travis], DB) - Arenduskeskkond on põhimõtteliselt valmis. Serveriks võtsime esialgselt kasutusele GCP Computation engine aga seoses GCP firewalli probleemidega liikusime ümber teisele serverile. Täna käib buildimine Travisega. 
 * Andmebaasi skeem ja tabelid - Skeem on olemas ning andmebaas töötab. 
 
 * Objektide loomine:
