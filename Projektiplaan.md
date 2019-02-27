@@ -19,19 +19,22 @@
 * Kõikide eventide vaade @Liine
 
 ## II iteratsioon
-* CI/CD - Continuous integration and continuous delivery
-* Domeen seadistada (debty.ga)
-* Võlgade aktsepteerimine / äraütlemine - kui kasutajale tekib võlg, siis peab ta selle aktsepteerima või sellest äraütlema
-* Debt-ide sidumine Evendiga
+* DevOps
+  * CI/CD - Continuous integration and continuous delivery
+  * Domeen seadistada (debty.ga)
+
 * Back end:
   * Algoritm optimiseerimiseks: jaotab, kes kellele maksab võla. Toimub ka võlgade optimeerimine ühe Eventi siseselt, mis tähendab, et kui näiteks Ingmar on võlgu Liinele 5 euri ja Liine on võlgu Rasmusele 6 euri, siis optimeerimise tulemusel on Ingmar võlgu Rasmusele 5 eurot ja Liine 1 euro.
   * Eventi üleminek Debt objektidele.
+  * Debt-ide sidumine Evendiga
+  * Võlgade aktsepteerimine / äraütlemine - kui kasutajale tekib võlg, siis peab ta selle aktsepteerima või sellest äraütlema
 
 * Front end:
   * Pangakonto lisamine pärast registreerumist
   * Implementeerida ürituse või võla nimetuse järgi otsimine
   * Kõikide debtide vaade
   * Ühe debti vaade
+  * Debti aktsepteerimine või äraütlemine (linnuke või x)
   * Eventi vaate lõpetamine
     * Inimeste lisamine / kustutamine
     * Billide lisamine / muutmine / kustutamine (popup / modal)
