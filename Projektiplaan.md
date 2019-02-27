@@ -23,7 +23,14 @@
 * Debt - sum, currency, payer, receiver. @Ingmar
 * Google liidestamine ja sellega sisselogimine
 * Rakenduse sisevaate täiustamine, disainimine ja ilusaks tegemine
-* Debtide vaade ja nende haldamine
+* Frontend:
+  * Kõikide debtide vaade
+  * Ühe debti vaade
+  * Eventi vaate lõpetamine
+    * Inimeste lisamine / kustutamine
+    * Billide lisamine / muutmine / kustutamine
+    * 
+
 * Võlad, võlgade maksmine ehk pangalingid
 
 ## III iteratsioon
