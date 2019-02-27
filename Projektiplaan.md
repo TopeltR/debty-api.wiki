@@ -22,13 +22,22 @@
 * Algoritm optimiseerimiseks: jaotab, kes kellele maksab ja tekitab Debt objektid. Toimub ka võlgade optimeerimine ühe Eventi siseselt, mis tähendab, et kui näiteks Ingmar on võlgu Liinele 5 euri ja Liine on võlgu Rasmusele 6 euri, siis optimeerimise tulemusel on Ingmar võlgu Rasmusele 5 eurot ja Liine 1 euro. @Liine
 * CI/CD - Continuous integration and continuous delivery
 * Domeen seadistada (debty.ga)
+* Võlgade aktsepteerimine / äraütlemine - kui kasutajale tekib võlg, siis peab ta selle aktsepteerima või sellest äraütlema
+* Debt-ide sidumine Evendiga
 * Frontend:
+  * Pangakonto lisamine pärast registreerumist
+  * Implementeerida ürituse või võla nimetuse järgi otsimine
   * Kõikide debtide vaade
   * Ühe debti vaade
   * Eventi vaate lõpetamine
     * Inimeste lisamine / kustutamine
     * Billide lisamine / muutmine / kustutamine (popup / modal)
-    * 
+  * Kasutajaprofiil
+    * Kasutajaandmete muutmine
+      * Parool
+      * Nimi
+      * Pangakonto
+
 
 * Võlad, võlgade maksmine ehk pangalingid
 
