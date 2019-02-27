@@ -4,18 +4,17 @@
 * Arenduskeskkond (server, CI/CD[Travis], DB) - Arenduskeskkond on põhimõtteliselt valmis. Serveriks võtsime esialgselt kasutusele GCP Computation engine aga seoses GCP firewalli probleemidega liikusime ümber teisele serverile. Täna käib buildimine Travisega. 
 * Andmebaasi skeem ja tabelid - Skeem on olemas ning andmebaas töötab. 
 
-* Objektide loomine:
-  * Event: title, users, guestUsers, bills, created, closed @Ingmar
-  * Bill: title, description, users, guestUsers, buyer, sum, currency, billPayments @Liine
-  * BillPayment: user, sum @Liine
-  * Rakenduse sisevaate MVP peamise funktsionaalsusega 
-    * Pealeht @Rasmus
-    * Sisselogimine  @Rasmus -> @Ingmar
-    * Registeermine @Rasmus  -> @Liine
-    * Eventi loomine @Ingmar
-    * Eventi vaade @Ingmar -> @Liine
-    * Kasutajaprofiil @Liine
-    * Kõikide eventide vaade @Liine -> @Rasmus
+* Back end:
+  * API põhimõtteliselt valmis
+  * Saab luua ja küsida erinevat moodi Evente, kasutajaid, võlgu. 
+  * Implementeerisime sisselogimise ja registreerimise Spring Security-ga.
+* Front end:
+  * Sisselogimise vaade
+  * Registreerimise vaade
+  * Avalehe vaate
+  * Kõikide eventide vaade
+  * Ühe eventi vaade
+  * Eventi loomise vaate.
 
 ### Mis jäi tegemata?
 * Eventi vaade poolik
