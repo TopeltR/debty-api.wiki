@@ -43,8 +43,9 @@
       * Parool
       * Nimi
       * Pangakonto
+  * Võlad, võlgade maksmine ehk pangalingid
 
-* Võlad, võlgade maksmine ehk pangalingid
+
 
 ## III iteratsioon
 * Google liidestamine ja sellega sisselogimine
