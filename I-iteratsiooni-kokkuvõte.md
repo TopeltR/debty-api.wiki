@@ -24,7 +24,8 @@ Jagasime ülesandeid sõbralikult ning vastavalt suurusele. Kui vaadata seda, et
   * Tegeles backendi kallal
   * Tegi registreerimislehe vaate, ühe ürituse vaate, kasutajaprofiili vaate
 * Ingmar
-  * Tegeles backendi kallal
+  * Lõi Person, BankAccount, Debt entity-d
+  * Lõi 
   * Tegi sisselogimise vaate, kodulehe vaate ja ürituse loomise vaate 
 * Rasmus
   * Tegeles serveri poole ülesse seadmisega
