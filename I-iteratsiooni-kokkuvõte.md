@@ -25,9 +25,10 @@ Jagasime ülesandeid sõbralikult ning vastavalt suurusele. Kui vaadata seda, et
   * Tegi Spring Security setupi, et saaks autentida vastu andmebaasi. Cookie loomine. Registreerimine backendis automaatse sisselogimisega. Corsi config.
   * Front-endis: registreerimislehe vaade, ühe ürituse vaade
 * Ingmar
-  * Lõi Person, BankAccount, Debt entity-d
-  * Lõi 
-  * Tegi sisselogimise vaate, kodulehe vaate ja ürituse loomise vaate 
+  * Lõi Event, Person, BankAccount, Debt entity-d
+  * Lõi EventService, EventControlleri, EventRepository ja lisas põhilised operatsioonid Eventide salvestamiseks ja küsimiseks
+  * Lõi DebtService, DebtControlleri, DebtRepository ja lisas põhilised operatsioonid Debtide salvestamiseks ja küsimiseks
+  * Tegi sisselogimise vaate, kodulehe vaate ja ürituse loomise vaate  
 * Rasmus
   * Tegeles serveri poole ülesse seadmisega
   * Tegi Travisega CI ning hetkel ei jõudnud teha CD, sest tuli keerukusi tulemüüriga
