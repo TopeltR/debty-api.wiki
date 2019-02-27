@@ -21,7 +21,7 @@
 ### Iga tiimiliikme roll ja tehtud töö
 Jagasime ülesandeid sõbralikult ning vastavalt suurusele. Kui vaadata seda, et ühe objekti loomiseks kulub minut ning mõne teise taski jaoks kulub tunde, siis üritasime siluda vastavalt töödele. 
 * Liine
-  * Back-endis: Event, Bill, BillPayment entityd; UserRepository; UserControlleris login ja register.
+  * Back-endis: Event, Bill, BillPayment entityd; UserRepository; UserControlleris login ja register; algne H2 andmebaasi seadistus.
   * Tegi Spring Security setupi, et saaks autentida vastu andmebaasi. Cookie loomine. Registreerimine backendis automaatse sisselogimisega. Corsi config.
   * Front-endis: registreerimislehe vaade, ühe ürituse vaade
 * Ingmar
