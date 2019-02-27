@@ -45,10 +45,8 @@
       * Pangakonto
   * Võlad, võlgade maksmine ehk pangalingid
 
-
-
 ## III iteratsioon
 * Google liidestamine ja sellega sisselogimine
-* Globaalne optimeerimine @Liine
+* Globaalne optimeerimine
 * Pakume võimalust optimeerida võlgu globaalselt kõigi kasutajate ja võlgade vahel
 
