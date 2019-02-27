@@ -28,6 +28,7 @@ Jagasime ülesandeid sõbralikult ning vastavalt suurusele. Kui vaadata seda, et
   * Lõi Event, Person, BankAccount, Debt entity-d
   * Lõi EventService, EventControlleri, EventRepository ja lisas põhilised operatsioonid Eventide salvestamiseks ja küsimiseks
   * Lõi DebtService, DebtControlleri, DebtRepository ja lisas põhilised operatsioonid Debtide salvestamiseks ja küsimiseks
+  * Vue projekti, axiose konfigureerimine (cookiede salvestamine ja kaasasaatmine päringuga)
   * Tegi sisselogimise vaate, kodulehe vaate ja ürituse loomise vaate  
 * Rasmus
   * Tegeles serveri poole ülesse seadmisega
