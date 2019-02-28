@@ -6,7 +6,7 @@
 
 * Back end:
   * API põhimõtteliselt valmis
-  * Saab luua ja küsida erinevat moodi Evente, kasutajaid, võlgu. 
+  * Saab luua ja küsida erinevat moodi Evente, Debte ja kasutajaid. 
   * Implementeerisime sisselogimise ja registreerimise Spring Security-ga.
 * Front end:
   * Sisselogimise vaade
