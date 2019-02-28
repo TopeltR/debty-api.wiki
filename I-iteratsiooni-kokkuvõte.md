@@ -11,10 +11,10 @@
 * Front end:
   * Sisselogimise vaade
   * Registreerimise vaade
-  * Avalehe vaate
+  * Avalehe vaade
   * Kõikide eventide vaade
   * Ühe eventi vaade
-  * Eventi loomise vaate.
+  * Eventi loomise vaade
 
 ### Mis jäi tegemata?
 * Eventi vaade poolik
