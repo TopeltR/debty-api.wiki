@@ -1,1 +1,1 @@
-Welcome to the debty-api wiki!
+![](https://puu.sh/CSSnS/7ab09b93f4.png)
