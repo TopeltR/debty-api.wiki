@@ -68,3 +68,7 @@ Jagasime ülesandeid sõbralikult ning vastavalt suurusele. Kui vaadata seda, et
       * Nimi
       * Pangakonto
   * Võlad, võlgade maksmine ehk pangalingid
+
+### Kuulajate soovitused
+* Kasutajatel võiks olla sõbrad, keda nad saavad lisada üritustesse
+* Võlgade vaade
