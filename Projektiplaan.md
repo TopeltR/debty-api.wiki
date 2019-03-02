@@ -45,6 +45,40 @@
       * Pangakonto
   * Võlad, võlgade maksmine ehk pangalingid
 
+* ### Nädalate kaupa
+  * #### 28.02 - 06.03
+    * Liine
+      * Üksiku debti lisamise vaade
+      * Bills tabel üksiku eventi vaates
+    * Rasmus
+      * Eventide vaade - klikitavaks ja otsing
+    * Ingmar
+      * Autocomplete korda
+      * Ühe eventi vaates editable fieldid
+  * #### 07.03 - 13.03
+    * Liine
+      * Event -> Bills
+    * Rasmus
+      * Kõikide Debtide vaade
+      * Contacts vaade
+    * Ingmar
+      * Bill-i lisamise vaade
+      * Ühe debti vaade (v.a pangalingid)
+  * #### 14.03 - 20.03
+    * Liine
+      * Pangakonto lisamise vaade
+    * Rasmus
+      * Accepting / declining debts (debts vaade ja debt vaade)
+    * Ingmar
+      * Kasutajaprofiil
+  * #### 21.03 - 27.03
+      * Pangalingid
+      * CI/CD
+      * Domeen
+  * #### 21.03 - 27.03
+  * #### 28.03 - 03.04
+
+
 ## III iteratsioon
 * Google liidestamine ja sellega sisselogimine
 * Globaalne optimeerimine
