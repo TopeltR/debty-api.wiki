@@ -57,7 +57,7 @@
       * Ühe eventi vaates editable fieldid ✅
   * #### 07.03 - 13.03
     * Liine
-      * Event -> Bills
+      * Event -> Debts
     * Rasmus
       * Kõikide Debtide vaade
       * Contacts vaade
