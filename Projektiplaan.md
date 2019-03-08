@@ -48,13 +48,13 @@
 * ### Nädalate kaupa
   * #### 28.02 - 06.03
     * Liine
-      * Üksiku debti lisamise vaade ✅
-      * Bills tabel üksiku eventi vaates ✅
+      * ✅ Üksiku debti lisamise vaade
+      * ✅ Bills tabel üksiku eventi vaates
     * Rasmus
-      * Eventide vaade - klikitavaks ja otsing ✅
+      * ✅ Eventide vaade - klikitavaks ja otsing
     * Ingmar
-      * Autocomplete korda ✅
-      * Ühe eventi vaates editable fieldid ✅
+      * ✅ Autocomplete korda
+      * ✅ Ühe eventi vaates editable fieldid
   * #### 07.03 - 13.03
     * Liine
       * Event -> Debts
@@ -76,7 +76,9 @@
       * CI/CD
       * Domeen
   * #### 21.03 - 27.03
+      * Testid
   * #### 28.03 - 03.04
+      * Valideerimine
 
 
 ## III iteratsioon
