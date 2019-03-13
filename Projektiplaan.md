@@ -69,6 +69,7 @@
       * Accepting / declining debts (debts vaade ja debt vaade)
     * Rasmus
       * Contacts vaade
+      * Debtide vaates sissetulevate ja väljaminevate debtide eristus
     * Ingmar
       * Ühe debti vaade (v.a pangalingid)
       * Kasutajaprofiil
