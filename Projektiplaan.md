@@ -57,19 +57,20 @@
       * ✅ Ühe eventi vaates editable fieldid
   * #### 07.03 - 13.03
     * Liine
-      * Event -> Debts
+      * ✅ Event -> Debts algoritm
     * Rasmus
-      * Kõikide Debtide vaade
-      * Contacts vaade
+      * ✅ Kõikide Debtide vaade
     * Ingmar
-      * Bill-i lisamise vaade
-      * Ühe debti vaade (v.a pangalingid)
+      * ✅ Bill-i lisamise vaade
   * #### 14.03 - 20.03
     * Liine
+      * Events -> Debts objektide salvestamine
       * Pangakonto lisamise vaade
-    * Rasmus
       * Accepting / declining debts (debts vaade ja debt vaade)
+    * Rasmus
+      * Contacts vaade
     * Ingmar
+      * Ühe debti vaade (v.a pangalingid)
       * Kasutajaprofiil
   * #### 21.03 - 27.03
       * Pangalingid
