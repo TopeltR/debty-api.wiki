@@ -71,6 +71,7 @@
       * Contacts vaade
       * Debtide vaates sissetulevate ja väljaminevate debtide eristus
     * Ingmar
+      * Ühe billi modal
       * Ühe debti vaade (v.a pangalingid)
       * Kasutajaprofiil
   * #### 21.03 - 27.03
