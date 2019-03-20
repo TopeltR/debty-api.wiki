@@ -84,6 +84,7 @@
       * Rasmus
         * Contacts vaate ilusaks tegemine
         * Events ja debts vaate ilusaks tegemine
+        * Friend request notifications
   * #### 21.03 - 27.03
       * Testid
       * Valideerimine
