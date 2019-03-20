@@ -79,6 +79,7 @@
         * Debti vaate lõpuni tegemine (edit)
       * Ingmar
         * Pangalingid
+        * Kasutajaprofiil not editing
       * Rasmus
         * Contacts vaate ilusaks tegemine
   * #### 21.03 - 27.03
