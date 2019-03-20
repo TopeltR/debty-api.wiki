@@ -64,19 +64,19 @@
       * ✅ Bill-i lisamise vaade
   * #### 14.03 - 20.03
     * Liine
-      * Events -> Debts objektide salvestamine
-      * Pangakonto lisamise vaade
+      * ✅ Events -> Debts objektide salvestamine
+      * ✅ Pangakonto lisamise vaade
       * Accepting / declining debts (debts vaade ja debt vaade)
     * Rasmus
       * Contacts vaade
       * Debtide vaates sissetulevate ja väljaminevate debtide eristus
     * Ingmar
-      * Ühe billi modal
+      * ✅ Ühe billi modal
       * Ühe debti vaade (v.a pangalingid)
-      * Kasutajaprofiil
+      * ✅ Kasutajaprofiil
   * #### 21.03 - 27.03
+
       * Pangalingid
-      * CI/CD
       * Domeen
   * #### 21.03 - 27.03
       * Testid
@@ -85,6 +85,7 @@
 
 
 ## III iteratsioon
+* CI/CD
 * Google liidestamine ja sellega sisselogimine
 * Globaalne optimeerimine
 * Pakume võimalust optimeerida võlgu globaalselt kõigi kasutajate ja võlgade vahel
