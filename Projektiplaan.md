@@ -66,16 +66,15 @@
     * Liine
       * ✅ Events -> Debts objektide salvestamine
       * ✅ Pangakonto lisamise vaade
-      * Accepting / declining debts (debts vaade ja debt vaade)
+      * ✅ Ühe debti vaade
     * Rasmus
-      * Contacts vaade
-      * Debtide vaates sissetulevate ja väljaminevate debtide eristus
+      * ✅ Contacts vaade
+      * ✅ Debtide vaates sissetulevate ja väljaminevate debtide eristus
     * Ingmar
       * ✅ Ühe billi modal
-      * Ühe debti vaade (v.a pangalingid)
       * ✅ Kasutajaprofiil
   * #### 21.03 - 27.03
-
+      * Accepting / declining debts (debts vaade ja debt vaade)
       * Pangalingid
       * Domeen
   * #### 21.03 - 27.03
