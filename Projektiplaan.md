@@ -80,6 +80,7 @@
       * Ingmar
         * Pangalingid
         * Kasutajaprofiil not editing
+        * Ühe billi vaade not editing
       * Rasmus
         * Contacts vaate ilusaks tegemine
   * #### 21.03 - 27.03
