@@ -83,6 +83,7 @@
         * Ühe billi vaade not editing
       * Rasmus
         * Contacts vaate ilusaks tegemine
+        * Events ja debts vaate ilusaks tegemine
   * #### 21.03 - 27.03
       * Testid
   * #### 28.03 - 03.04
