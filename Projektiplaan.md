@@ -74,9 +74,13 @@
       * ✅ Ühe billi modal
       * ✅ Kasutajaprofiil
   * #### 21.03 - 27.03
-      * Accepting / declining debts (debts vaade ja debt vaade)
-      * Pangalingid
-      * Domeen
+      * Liine
+        * Accepting / declining debts (debts vaade ja debt vaade)
+        * Debti vaate lõpuni tegemine (edit)
+      * Ingmar
+        * Pangalingid
+      * Rasmus
+        * Contacts vaate ilusaks tegemine
   * #### 21.03 - 27.03
       * Testid
   * #### 28.03 - 03.04
