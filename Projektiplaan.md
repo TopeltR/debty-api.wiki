@@ -77,6 +77,7 @@
       * Liine
         * Accepting / declining debts (debts vaade ja debt vaade)
         * Debti vaate lõpuni tegemine (edit)
+        * Turvalisus
       * Ingmar
         * Pangalingid
         * Kasutajaprofiil not editing
