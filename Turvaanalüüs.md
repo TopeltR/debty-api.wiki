@@ -5,7 +5,7 @@ SQL Injectioni vastu oleme turvatud. Kui kasutaja üritab sisestada String välj
 ![sql injection](https://www.upload.ee/image/9724529/SQL.PNG)
 
 ## Data Access
-Meie rakenduses on hetkel võimalik igaühel, kes on sisse logitud, pääseda ligi kõigi andmetele ja ka muuta kõigi andmeid. Tegime alguses nii, et front-endis oleks kiirem prototüüpida ja mõned funktsionaalsused nagu kontaktide lisamine ning küsimine polnud back-endis implementeeritud (seetõttu pidi küsima serveril kasutaja sõprade asemel näiteks kõiki kasutajaid üldse). Kui kõik funktsionaalsused on implementeeritud, siis saab parandada turvavea.
+Meie rakenduses on hetkel võimalik igaühel, kes on sisse logitud, pääseda ligi kõigi andmetele ja ka muuta kõigi andmeid. Tegime alguses nii, et front-endis oleks kiirem prototüüpida ja mõned funktsionaalsused nagu kontaktide lisamine ning küsimine polnud back-endis implementeeritud (seetõttu pidi küsima serverilt kasutaja sõprade asemel näiteks kõiki kasutajaid). Kui kõik funktsionaalsused on implementeeritud, siis saab parandada turvavea.
 ![data access](https://www.upload.ee/image/9724534/data.PNG)
 
 ## Muud turvalisuse aspektid
