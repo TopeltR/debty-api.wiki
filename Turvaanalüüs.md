@@ -20,6 +20,7 @@ Meie rakenduses on hetkel võimalik igaühel, kes on sisse logitud, pääseda li
   * Tegelt peaks saama seda teha ainult ürituse looja
 * Reset password nupp puudub
 * Kui sa saad kasutaja kontole ligi, saad passwordi ära muuta
+  * Turvalisuse suurendamiseks peaks saatma kinnituskirja e-mailiga
 ### Süsteemi tase
 * Kõik paroolid hashitakse kasutada BCrypt algoritmiga, mida soolatakse 11 korda.
 * Puudub andmete logimine
