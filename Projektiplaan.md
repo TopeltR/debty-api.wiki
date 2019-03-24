@@ -86,12 +86,11 @@
         * Contacts vaate ilusaks tegemine
         * Events ja debts vaate ilusaks tegemine
         * Friend request notifications
-  * #### 21.03 - 27.03
+  * #### 28.03 - 03.04
+      * Review
       * Testid
       * Valideerimine
       * Refactoring
-  * #### 28.03 - 03.04
-      * Review
 
 
 ## III iteratsioon
