@@ -77,23 +77,26 @@
       * Turvalisus - andmetele ligipääs
       * Liine
         * Accepting / declining debts (debts vaade ja debt vaade)
-        * Debti vaate lõpuni tegemine (edit)
+        * ✅ Debti vaate lõpuni tegemine (edit)
       * Ingmar
-        * Pangalingid
-        * Kasutajaprofiil not editing
-        * Ühe billi vaade not editing
+        * ✅ Pangalingid
+        * ✅ Kasutajaprofiil not editing
+        * ✅ Backend testimise alustamine
       * Rasmus
-        * Contacts vaate ilusaks tegemine
-        * Events ja debts vaate ilusaks tegemine
-        * Friend request notifications
+        * ✅ Contacts vaate ilusaks tegemine
+        * ✅ Friend request notifications
   * #### 28.03 - 03.04
-      * Review
-      * Testid
-      * Valideerimine
-      * Refactoring
-
+      * Back-end testid
+      * Debtide staatused
+      * Accept/decline
+      * Maksmine
+      * Close event
+      * Front-end testid
+      * OAuth2 Google
 
 ## III iteratsioon
+* Events ja debts vaate ilusaks tegemine
+* Valideerimine
 * CI/CD
 * Google liidestamine ja sellega sisselogimine
 * Globaalne optimeerimine
