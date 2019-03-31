@@ -94,6 +94,7 @@
       * Front-end testid
       * OAuth2 Google
       * Välja logimine
+      * Debt balance
 
 ## III iteratsioon
 * Events ja debts vaate ilusaks tegemine
