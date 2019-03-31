@@ -86,13 +86,14 @@
         * ✅ Contacts vaate ilusaks tegemine
         * ✅ Friend request notifications
   * #### 28.03 - 03.04
-      * Back-end testid
-      * Debtide staatused
-      * Accept/decline
-      * Maksmine
-      * Close event
+      * ✅ Back-end testid (v.a DebtDistribution)
+      * ✅ Debtide staatused
+      * ✅ Accept/decline
+      * ✅ Maksmine
+      * ✅ Close event
       * Front-end testid
       * OAuth2 Google
+      * Välja logimine
 
 ## III iteratsioon
 * Events ja debts vaate ilusaks tegemine
