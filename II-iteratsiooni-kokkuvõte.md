@@ -21,12 +21,11 @@ Peamiselt tegelesime võlgade osa implementeerimisega. Enamus tegevusi oli front
 * Front end
   * Liine
     * Võla loomise vaade
-    * Navigatsiooniribal väljalogimine
     * Võla vaate uuendamine ja ilusaks tegemine
+    * Võla staatus ja selle järgi filtreerimine
+    * Navigatsiooniribal väljalogimine
     * Pangakonto lisamise modal
     * Ürituse kinnipanemise modal koos arvutatud võlgade infoga
-    * Võlgade vaates võlgade filtreerimine staatuse järgi
-    * Võla staatus
   * Ingmar
     * Kasutajaprofiil
     * Üritustes arvete loomine ja muutmine modal
