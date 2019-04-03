@@ -50,5 +50,6 @@ Peamiselt tegelesime võlgade osa implementeerimisega. Enamus tegevusi oli front
 * Backend andmete pärimisel rollid
 * Backend mudelite kitsendused
 * CI/CD AWS
+* Domeeni seadistamine
 * Globaalne optimeerimine
 * Pakume võimalust optimeerida võlgu globaalselt kõigi kasutajate ja võlgade vahel
