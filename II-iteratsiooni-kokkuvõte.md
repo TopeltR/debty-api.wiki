@@ -42,3 +42,13 @@ Peamiselt tegelesime võlgade osa implementeerimisega. Enamus tegevusi oli front
 * CI/CD ja domeeni setup tegemata
 
 ### III iteratsiooni plaan
+* Eventsis tabeli asemel cardid varjudega
+* Debts vaates tabelite kujunduse muutmine
+* Evendi kustutamine, billide kustutamine, billist inimeste kustutamine
+* Üritusest inimese eemaldamine
+* Vormide valideerimine frontendis
+* Backend andmete pärimisel rollid
+* Backend mudelite kitsendused
+* CI/CD AWS
+* Globaalne optimeerimine
+* Pakume võimalust optimeerida võlgu globaalselt kõigi kasutajate ja võlgade vahel
