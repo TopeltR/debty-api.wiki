@@ -22,10 +22,9 @@ Peamiselt tegelesime võlgade osa implementeerimisega. Enamus tegevusi oli
 
 
 ### Mis jäi tegemata?
-* 
-
+* CI/CD ja domeeni setup tegemata
 
 ### Iga tiimiliikme roll ja tehtud töö
-
+* 
 
 ### III iteratsiooni plaan
