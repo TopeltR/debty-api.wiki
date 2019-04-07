@@ -91,10 +91,9 @@
       * ✅ Accept/decline
       * ✅ Maksmine
       * ✅ Close event
-      * Front-end testid
-      * OAuth2 Google
-      * Välja logimine
-      * Debt balance
+      * ✅ Front-end testid
+      * ✅ Välja logimine
+      * ✅ Debt balance
 
 ## III iteratsioon
 * Eventsis tabeli asemel cardid varjudega
