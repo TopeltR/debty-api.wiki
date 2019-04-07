@@ -110,14 +110,14 @@
 
 * ### Nädalate kaupa
 
-* #### 04.04 - 10.04
-  * Liine
-    * Globaalne optimiseerimise algoritm analüüs
-    * Eventide ja debtide kustutamise nupud
-  * Rasmus
-    * AWS CI/CD
-  * Ingmar
-    * Bug fixid
-    * Events vaates cardide peale
-    * Debts vaates tabel mobiilile
+  * #### 04.04 - 10.04
+    * Liine
+      * Globaalne optimiseerimise algoritm analüüs
+      * Eventide ja debtide kustutamise nupud
+    * Rasmus
+      * AWS CI/CD
+    * Ingmar
+      * Bug fixid
+      * Events vaates cardide peale
+      * Debts vaates tabel mobiilile
 
