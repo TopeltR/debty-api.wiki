@@ -111,12 +111,12 @@
 * ### Nädalate kaupa
 
 * #### 04.04 - 10.04
- * Liine
+  * Liine
     * Globaalne optimiseerimise algoritm analüüs
     * Eventide ja debtide kustutamise nupud
- * Rasmus
+  * Rasmus
     * AWS CI/CD
- * Ingmar
+  * Ingmar
     * Bug fixid
     * Events vaates cardide peale
     * Debts vaates tabel mobiilile
