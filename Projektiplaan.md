@@ -108,3 +108,16 @@
 * Globaalne optimeerimine
 * Pakume võimalust optimeerida võlgu globaalselt kõigi kasutajate ja võlgade vahel
 
+* ### Nädalate kaupa
+
+* #### 04.04 - 10.04
+ * Liine
+    * Globaalne optimiseerimise algoritm analüüs
+    * Eventide ja debtide kustutamise nupud
+ * Rasmus
+    * AWS CI/CD
+ * Ingmar
+    * Bug fixid
+    * Events vaates cardide peale
+    * Debts vaates tabel mobiilile
+
