@@ -111,12 +111,32 @@
 
   * #### 04.04 - 10.04
     * Liine
-      * Globaalne optimiseerimise algoritm analüüs
-      * Eventide ja debtide kustutamise nupud
+      * ✅ Globaalne optimiseerimise algoritm analüüs
+      * ✅ Eventide ja debtide kustutamise nupud
+      * ✅ Events vaates cardide peale
+      * ✅ Fix Contacts
+      * ✅ Formides required fields, max length
     * Rasmus
-      * AWS CI/CD
+      * ✅ PostgreSQL andmebaasi peale rakendus
+      * ✅ AWS Deploy
     * Ingmar
-      * Bug fixid
-      * Events vaates cardide peale
-      * Debts vaates tabel mobiilile
+      * ✅ AddBill bug fixid
+      * ✅ Kasutajaprofiil, avalehe varjud
+      * ✅ Debts vaates tabel mobiilile + ümberkujundus
+      * ✅ EventForm required fields
+
+  * #### 11.04 - 17.04
+    * Liine
+      * API turvalisus + rollid
+      * Kitsendused
+      * Navbar highlight active nav
+      * Allow commas in numbers analüüs
+    * Rasmus
+      * CI/CD
+    * Ingmar
+      * Formides type'id ja min lengthid
+      * Navbar highlight active nav
+      * Testida võlgade jaotuse toimimist
+      * Dummy userid
+
 
