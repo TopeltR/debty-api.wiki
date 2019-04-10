@@ -127,7 +127,7 @@
 
   * #### 11.04 - 17.04
     * Liine
-      * API turvalisus + rollid
+      * API turvalisus + "rollid"
       * Kitsendused
       * Navbar highlight active nav
       * Allow commas in numbers analüüs
@@ -135,8 +135,13 @@
       * CI/CD
     * Ingmar
       * Formides type'id ja min lengthid
-      * Navbar highlight active nav
+      * Required fieldide tärnid
       * Testida võlgade jaotuse toimimist
-      * Dummy userid
+      * Dummy useritega lisamine billis
 
+  * #### 18.04 - 24.04
+    * Debts notification ja mummukesed
+    * Delete people from bill, event
+    * Dummy useritega arvestamine debti elutsüklis
+    
 
