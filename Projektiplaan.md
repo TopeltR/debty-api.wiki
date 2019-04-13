@@ -76,7 +76,7 @@
   * #### 21.03 - 27.03
       * Turvalisus - andmetele ligipääs
       * Liine
-        * Accepting / declining debts (debts vaade ja debt vaade)
+        * ✅ Accepting / declining debts (debts vaade ja debt vaade)
         * ✅ Debti vaate lõpuni tegemine (edit)
       * Ingmar
         * ✅ Pangalingid
