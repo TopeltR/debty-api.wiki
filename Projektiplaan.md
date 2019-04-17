@@ -127,21 +127,31 @@
 
   * #### 11.04 - 17.04
     * Liine
-      * API turvalisus + "rollid"
-      * Kitsendused
+      * ✅ API turvalisus + "rollid"
+      * ✅ Kitsendused
       * Navbar highlight active nav
       * Allow commas in numbers analüüs
     * Rasmus
-      * CI/CD
+      * ✅ CI/CD arendus
     * Ingmar
-      * Formides type'id ja min lengthid
-      * Required fieldide tärnid
-      * Testida võlgade jaotuse toimimist
+      * ✅ Formides type'id ja min lengthid
+      * ✅ Required fieldide tärnid
+      * ✅ Testida võlgade jaotuse toimimist
       * Dummy useritega lisamine billis
 
   * #### 18.04 - 24.04
-    * Debts notification ja mummukesed
-    * Delete people from bill, event
+    * Liine
+      * Navbar highlight active nav
+      * Allow commas in numbers analüüs
+      * Debts notification ja mummukesed
+    * Rasmus
+      * CI/CD arendus
+    * Ingmar
+      * Dummy useritega lisamine billis
+      * Delete people from bill, event
+      * Spinnerid igale poole
+    
+    * Küsida globaalse optimisatsiooni kohta arvamust
     * Dummy useritega arvestamine debti elutsüklis
     
 
