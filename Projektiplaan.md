@@ -129,15 +129,12 @@
     * Liine
       * ✅ API turvalisus + "rollid"
       * ✅ Kitsendused
-      * Navbar highlight active nav
-      * Allow commas in numbers analüüs
     * Rasmus
       * ✅ CI/CD arendus
     * Ingmar
       * ✅ Formides type'id ja min lengthid
       * ✅ Required fieldide tärnid
       * ✅ Testida võlgade jaotuse toimimist
-      * Dummy useritega lisamine billis
 
   * #### 18.04 - 24.04
     * Liine
