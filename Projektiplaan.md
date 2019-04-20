@@ -138,14 +138,14 @@
 
   * #### 18.04 - 24.04
     * Liine
-      * Navbar highlight active nav
-      * Allow commas in numbers analüüs
-      * Debts notification ja mummukesed
+      * ✅ Navbar highlight active nav
+      * ✅ Allow commas in numbers analüüs
+      * ✅ Debts notification ja mummukesed
     * Rasmus
       * CI/CD arendus
     * Ingmar
       * Dummy useritega lisamine billis
-      * Delete people from bill, event
+      * ✅ Delete people from bill, event
       * Spinnerid igale poole
     
     * Küsida globaalse optimisatsiooni kohta arvamust
