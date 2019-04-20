@@ -146,7 +146,7 @@
     * Ingmar
       * Dummy useritega lisamine billis
       * ✅ Delete people from bill, event
-      * Spinnerid igale poole
+      * ✅ Spinnerid igale poole
     
     * Küsida globaalse optimisatsiooni kohta arvamust
     * Dummy useritega arvestamine debti elutsüklis
