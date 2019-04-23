@@ -2,7 +2,11 @@
 ## Tehtud töö ja iga tiimiliikme roll
 ### Liine
   * API piirangud
-  * 
+  * Ürituse kustutamise võimalus
+  * Võla kustutamine ürituses
+  * Back-endi API muudatuste ümber toomine
+  * Uue võla teavitused
+  * Koodi refaktoreerimine
 ### Rasmus
   * Request mappingu muutmine üldisemaks
   * Koostas S3 bucketisse front-endi ja back-endi AWS EC2 syncimise gradle taskid.
@@ -25,7 +29,7 @@
   * Panna CI/CD täielikult tööle
   * Gradle deploy viimistlemine  
   **Liine**  
-  * te  
+  * 
   **Ingmar** 
   * to
   
