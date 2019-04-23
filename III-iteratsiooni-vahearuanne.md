@@ -1,15 +1,31 @@
 # Vahearuanne
 ## Tehtud töö ja iga tiimiliikme roll
 ### Liine
-  * asd
+  * API piirangud
+  * 
 ### Rasmus
-  * asd
+  * Request mappingu muutmine üldisemaks
+  * Koostas S3 bucketisse front-endi ja back-endi AWS EC2 syncimise gradle taskid.
+  * Konfigureeris AWS EC2 rakenduse tööks
+  * Konfigureeris RDS-i kasutamise rakenduses (Postgresql)
+  * Pani rakenduse suhtlema S3 -> EC2 -> RDS
+  * Tegeles CI/CD ehitamisega
 ### Ingmar
   * asd
 ## Probleemid
-  * asd
+  * Ei ole veel saanud nimekirje lahendumist AWS Starter Accountiga tööle.
 ## Kahe viimase nädala plaan
 ### 14 nädal
-  * asd
+  **Rasmus**  
+  * Lahendada nimekirje probleemid  
+  **Liine**  
+  **Ingmar** 
 ### 15 nädal
-  * asd
+  **Rasmus**  
+  * Panna CI/CD täielikult tööle
+  * Gradle deploy viimistlemine  
+  **Liine**  
+  * te  
+  **Ingmar** 
+  * to
+  
