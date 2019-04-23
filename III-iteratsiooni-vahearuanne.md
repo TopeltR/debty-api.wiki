@@ -12,7 +12,7 @@
   * Koostas S3 bucketisse front-endi ja back-endi AWS EC2 syncimise gradle taskid.
   * Konfigureeris AWS EC2 rakenduse tööks
   * Konfigureeris RDS-i kasutamise rakenduses (Postgresql)
-  * Pani rakenduse suhtlema S3 -> EC2 -> RDS
+  * Pani rakenduse suhtlema S3 <-> EC2 <-> RDS
   * Tegeles CI/CD ehitamisega
 ### Ingmar
   * asd
@@ -22,14 +22,21 @@
 ### 14 nädal
   **Rasmus**  
   * Lahendada nimekirje probleemid  
+
   **Liine**  
+  * asd  
+
   **Ingmar** 
+  * asd  
+
 ### 15 nädal
   **Rasmus**  
   * Panna CI/CD täielikult tööle
   * Gradle deploy viimistlemine  
+
   **Liine**  
-  * 
+  * ta   
+
   **Ingmar** 
   * to
   
