@@ -33,7 +33,7 @@
   * Lahendada nimekirje probleemid  
 
   **Liine**  
-  * Dummy userid debti elutsüklis ja optimeerimise algoritmis - nendega seotud võlgasid ei tohiks muuta ning debti staatus ei tohiks oodata nende taga
+  * Dummy userid (ehk registreerimata kasutajad) debti elutsüklis ja optimeerimise algoritmis - nendega seotud võlgasid ei tohiks muuta ning debti staatus ei tohiks oodata nende taga
 
   **Ingmar** 
   * Frontend'i store'id teha, et salvestada päringute tulemusi
