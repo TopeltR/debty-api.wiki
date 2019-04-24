@@ -166,6 +166,7 @@
       * Doggo ipsum asendada register lehel päris tekstiga
     * Ingmar
       * Soovitused koodi kohta implementeerida
-      * Front-end store'd
+      * Front-end store'd ?
+      * Required fieldid kujundada ümber
    
 
