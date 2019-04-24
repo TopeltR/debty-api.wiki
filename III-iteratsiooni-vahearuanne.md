@@ -7,6 +7,7 @@
   * Back-endi API muudatuste ümber toomine
   * Uue võla teavitused, listides märked kui võlg ootab tegevust kasutaja poolt
   * Koodi refaktoreerimine
+  * Aktiivse tabi nägemine navbaris, disain
 ### Rasmus
   * Request mappingu muutmine üldisemaks
   * Koostas S3 bucketisse front-endi ja back-endi AWS EC2 syncimise gradle taskid.
