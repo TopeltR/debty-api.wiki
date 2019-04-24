@@ -142,9 +142,8 @@
       * ✅ Allow commas in numbers analüüs
       * ✅ Debts notification ja mummukesed
     * Rasmus
-      * CI/CD arendus
+      * ✅ CI/CD arendus
     * Ingmar
-      * Dummy useritega lisamine billis
       * ✅ Delete people from bill, event
       * ✅ Spinnerid igale poole
     
@@ -158,6 +157,8 @@
       * Globaalne optimeerimine
       * favicon teha
       * Pangalinke peab mitte täitma infoga kui panga kontot pole
+      * Eemaldada dummy user debtist
+      * Filtreerimine fixida debtide vaates
     * Rasmus
       * Soovitused koodi kohta implementeerida
       * Domeen
