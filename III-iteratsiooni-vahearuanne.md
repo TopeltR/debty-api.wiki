@@ -24,6 +24,9 @@
   * Spinnerite lisamine laadimisel
 ## Probleemid
   * Ei ole veel saanud nimekirje lahendumist AWS Starter Accountiga tööle.
+  * Pole kindel, kas võlgade globaalne optimeerimine on mõistlik ja vajalik funktsionaalsus
+  * Pole kindel, kas lubada mitteregistreerunud kasutajatele lubada võlgu lisada
+  * Iga lehe laadimisel tehakse uus päring, mis mõnikord küsib samu asju, mis enne küsiti. Peaks salvestama päringu tulemused store'i ja esialgu sealt laadima ning uuendama pärast.
 ## Kahe viimase nädala plaan
 ### 14 nädal
   **Rasmus**  
@@ -33,16 +36,19 @@
   * Dummy userid debti elutsüklis ja optimeerimise algoritmis - nendega seotud võlgasid ei tohiks muuta ning debti staatus ei tohiks oodata nende taga
 
   **Ingmar** 
-  * asd  
+  * Frontend'i store'id teha, et salvestada päringute tulemusi
+  * Soovitused koodibaasi osas implementeerida
 
 ### 15 nädal
   **Rasmus**  
   * Panna CI/CD täielikult tööle
-  * Gradle deploy viimistlemine  
+  * Gradle deploy viimistlemine
+  * Backend testid
 
   **Liine**  
-  * Globaalne optimeerimine ?
+  * Globaalne optimeerimine (?)
 
-  **Ingmar** 
-  * to
+  **Ingmar**
+  * Koodi refaktoreerimine
+  * Front-end testid
   
