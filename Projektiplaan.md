@@ -150,5 +150,21 @@
     
     * Küsida globaalse optimisatsiooni kohta arvamust
     * Dummy useritega arvestamine debti elutsüklis
-    
+  * #### 25.04 - 01.05
+    * Bughunt
+    * Vana passwordi küsimine passwordi vahetamisel
+    * Liine
+      * Soovitused koodi kohta implementeerida
+      * Globaalne optimeerimine
+      * favicon teha
+      * Pangalinke peab mitte täitma infoga kui panga kontot pole
+    * Rasmus
+      * Soovitused koodi kohta implementeerida
+      * Domeen
+      * CI/CD täiendamine
+      * Doggo ipsum asendada register lehel päris tekstiga
+    * Ingmar
+      * Soovitused koodi kohta implementeerida
+      * Front-end store'd
+   
 
