@@ -30,7 +30,7 @@
   * Lahendada nimekirje probleemid  
 
   **Liine**  
-  * asd  
+  * Dummy userid debti elutsüklis ja optimeerimise algoritmis - nendega seotud võlgasid ei tohiks muuta ning debti staatus ei tohiks oodata nende taga
 
   **Ingmar** 
   * asd  
@@ -41,7 +41,7 @@
   * Gradle deploy viimistlemine  
 
   **Liine**  
-  * ta   
+  * Globaalne optimeerimine ?
 
   **Ingmar** 
   * to
