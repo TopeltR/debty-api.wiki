@@ -5,7 +5,7 @@
   * Ürituse kustutamise võimalus
   * Võla kustutamine ürituses
   * Back-endi API muudatuste ümber toomine
-  * Uue võla teavitused
+  * Uue võla teavitused, listides märked kui võlg ootab tegevust kasutaja poolt
   * Koodi refaktoreerimine
 ### Rasmus
   * Request mappingu muutmine üldisemaks
