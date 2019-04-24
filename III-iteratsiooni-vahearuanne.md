@@ -16,7 +16,12 @@
   * Pani rakenduse suhtlema S3 <-> EC2 <-> RDS
   * Tegeles CI/CD ehitamisega
 ### Ingmar
-  * asd
+  * Ürituses arve lisamise modali bugide parandus
+  * Vaadete (avaleht, üritused, võlad, ühe ürituse vaade) ühtsele kujundusele viimine
+  * Vormide valideerimine ja tüübid
+  * Võlgade jaotuse testimine
+  * Inimeste kustutamise funktsionaalsus üritusest ja arvest
+  * Spinnerite lisamine laadimisel
 ## Probleemid
   * Ei ole veel saanud nimekirje lahendumist AWS Starter Accountiga tööle.
 ## Kahe viimase nädala plaan
