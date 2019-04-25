@@ -168,5 +168,6 @@
       * Soovitused koodi kohta implementeerida
       * Front-end store'd ?
       * Required fieldid kujundada ümber
+      * Add Bill'i nupud: Calculate from participations, Split sum equally between participants
    
 
