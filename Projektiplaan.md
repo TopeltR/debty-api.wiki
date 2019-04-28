@@ -158,6 +158,7 @@
       * ✅ Pangalinke peab mitte täitma infoga kui panga kontot pole
       * ✅ Eemaldada dummy user debtist
       * ✅ Filtreerimine fixida debtide vaates
+      * ✅ Debt staatuse muutmiste jaoks eraldi päringud - õiguste tõttu
     * Rasmus
       * ✅ Soovitused koodi kohta implementeerida
       * Domeen
