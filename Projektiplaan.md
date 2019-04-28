@@ -165,7 +165,7 @@
       * ✅ Doggo ipsum asendada register lehel päris tekstiga
     * Ingmar
       * ✅ Soovitused koodi kohta implementeerida
-      * Required fieldid kujundada ümber
+      * ✅ Required fieldid kujundada ümber
       * Add Bill'i nupud: Calculate from participations, Split sum equally between participants
       * Front-end store'd
    
