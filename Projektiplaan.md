@@ -162,7 +162,7 @@
       * ✅ Soovitused koodi kohta implementeerida
       * Domeen
       * CI/CD täiendamine
-      * Doggo ipsum asendada register lehel päris tekstiga
+      * ✅ Doggo ipsum asendada register lehel päris tekstiga
     * Ingmar
       * ✅ Soovitused koodi kohta implementeerida
       * Required fieldid kujundada ümber
