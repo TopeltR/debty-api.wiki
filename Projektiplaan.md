@@ -161,7 +161,7 @@
     * Rasmus
       * ✅ Soovitused koodi kohta implementeerida
       * Domeen
-      * CI/CD täiendamine
+      * ✅ CI/CD täiendamine (Front end CD ei teinud sest credentials uuenevad iga 30min tagant)
       * ✅ Doggo ipsum asendada register lehel päris tekstiga
     * Ingmar
       * ✅ Soovitused koodi kohta implementeerida
