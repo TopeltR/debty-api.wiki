@@ -166,7 +166,7 @@
     * Ingmar
       * ✅ Soovitused koodi kohta implementeerida
       * ✅ Required fieldid kujundada ümber
-      * Add Bill'i nupud: Calculate from participations, Split sum equally between participants
+      * ✅ Add Bill'i nupud: Calculate from participations, Split sum equally between participants
       * Front-end store'd
    
 
