@@ -153,21 +153,20 @@
     * Bughunt
     * Vana passwordi küsimine passwordi vahetamisel
     * Liine
-      * Soovitused koodi kohta implementeerida
-      * Globaalne optimeerimine
+      * ✅ Soovitused koodi kohta implementeerida
       * favicon teha
       * Pangalinke peab mitte täitma infoga kui panga kontot pole
       * Eemaldada dummy user debtist
       * Filtreerimine fixida debtide vaates
     * Rasmus
-      * Soovitused koodi kohta implementeerida
+      * ✅ Soovitused koodi kohta implementeerida
       * Domeen
       * CI/CD täiendamine
       * Doggo ipsum asendada register lehel päris tekstiga
     * Ingmar
-      * Soovitused koodi kohta implementeerida
-      * Front-end store'd ?
+      * ✅ Soovitused koodi kohta implementeerida
       * Required fieldid kujundada ümber
       * Add Bill'i nupud: Calculate from participations, Split sum equally between participants
+      * Front-end store'd
    
 
