@@ -154,10 +154,10 @@
     * Vana passwordi küsimine passwordi vahetamisel
     * Liine
       * ✅ Soovitused koodi kohta implementeerida
-      * favicon teha
-      * Pangalinke peab mitte täitma infoga kui panga kontot pole
-      * Eemaldada dummy user debtist
-      * Filtreerimine fixida debtide vaates
+      * ✅ favicon teha
+      * ✅ Pangalinke peab mitte täitma infoga kui panga kontot pole
+      * ✅ Eemaldada dummy user debtist
+      * ✅ Filtreerimine fixida debtide vaates
     * Rasmus
       * ✅ Soovitused koodi kohta implementeerida
       * Domeen
