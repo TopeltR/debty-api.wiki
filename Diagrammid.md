@@ -26,4 +26,4 @@ Allpool on võimalik näha ära kõik klasside vahelised seosed.
 
 # Front-end vaadete diagramm
 
-![Front-end vaadete diagramm](https://imgur.com/OuqEqrW.png)
+![Front-end vaadete diagramm](https://svgshare.com/i/Crh.svg)
