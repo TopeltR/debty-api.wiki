@@ -18,8 +18,8 @@ Allpool on võimalik näha ära kõik klasside vahelised seosed.
 
 # Event seosete diagramm
 
-![Event seosete diagramm](https://i.ibb.co/DGYXbx0/Event-seosed.png)
+![Event seosete diagramm](https://i.ibb.co/QFBvSQ7/Event-seosed.png)
 
 # Debt seosete diagramm
 
-![Debt seosete diagramm](https://i.ibb.co/jbz4s6T/Debt-seosed.png)
+![Debt seosete diagramm](https://i.ibb.co/7jQcg8d/Debt-seosed.png)
