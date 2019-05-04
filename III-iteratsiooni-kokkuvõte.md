@@ -23,3 +23,8 @@
   * Continuous Integration/ Continuous Development valmis
   * Eraldiseisev PostgreSQL andmebaas
   * Rakenduse välisvõrku tõstmine
+
+## Mis jäi tegemata? 
+  * Dummy userid
+  * Globaalne optimeerimine
+  * Oma domeeni implementeerimine
