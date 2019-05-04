@@ -12,9 +12,11 @@
   * Arve lisamisel ürituses saab nüüd kalkuleerida osakaaludest lõppsumma ja lõppsumma jagada osalejate vahel võrdselt.
 * Liine
   * Rakenduse turvalisus ja rollid
-  * Uue võla teavitused
   * Navbari disaini ümber tegemine
-  * Avalehel märked võlgade juures, kui võlg ootab tegevust kasutaja poolt
+  * Avalehel ja Navbaril märked võlgade juures, kui võlg ootab tegevust kasutaja poolt
+  * Ürituste vaate disaini muutmine
+    * Tabeli vaatest kaartide vaate loomine
+  * Lehe faviconi muudatus
 * Rasmus
   * Continuous Integration/ Continuous Development valmis
   * Eraldiseisev PostgreSQL andmebaas
