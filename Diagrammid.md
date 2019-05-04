@@ -27,3 +27,7 @@ Allpool on võimalik näha ära kõik klasside vahelised seosed.
 # Front-end vaadete diagramm
 
 ![Front-end vaadete diagramm](https://svgshare.com/i/Crh.svg)
+
+# Debt controlleri jadadiagramm
+
+![Debt controlleri jadadiagramm](https://svgshare.com/i/Crs.svg)
