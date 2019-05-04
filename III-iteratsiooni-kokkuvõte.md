@@ -11,7 +11,7 @@
     * Võlgade ja ürituste ja avalehe vaatel algselt kuvatakse eelmisena laetud infot ja peale seda uuendatakse andmed. Saavutame sellega tulemuse, kus iga vaate laadimisel ei ole vaja küsida andmeid, vaid jooksvalt uuendatakse neid. 
   * Arve lisamisel ürituses saab nüüd kalkuleerida osakaaludest lõppsumma ja lõppsumma jagada osalejate vahel võrdselt.
 * Liine
-  * API turvalisus ja rollid
+  * Rakenduse turvalisus ja rollid
   * Uue võla teavitused
   * Navbari disaini ümber tegemine
   * Avalehel märked võlgade juures, kui võlg ootab tegevust kasutaja poolt
