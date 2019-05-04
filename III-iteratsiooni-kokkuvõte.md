@@ -22,3 +22,4 @@
 * Rasmus
   * Continuous Integration/ Continuous Development valmis
   * Eraldiseisev PostgreSQL andmebaas
+  * Rakenduse välisvõrku tõstmine
