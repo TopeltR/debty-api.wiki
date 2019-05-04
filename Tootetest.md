@@ -58,3 +58,14 @@ Arve salvestatakse nupuga "Save".
 
 ### Tulemused
 ...
+
+## Ülesanne 6
+1. Vaata kõiki oma võlgasid
+2. Leia üks võlg, mida sa pead maksma
+3. Kinnita võlg makstuks
+
+### Oodatav tulemus
+Avatakse kõikide võlgade vaade, kui see pole veel lahti.
+Filtreeritakse võlgasid, et leida "Accepted" staatusega võlad või leitakse need käsitsi.
+Nende hulgast valitakse üks väljaminev võlg ja avatakse see.
+Võla vaates vajutatakse nuppu "I have paid"
