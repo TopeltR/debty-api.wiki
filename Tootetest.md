@@ -12,9 +12,49 @@ Valitakse alamleht "Contacts".
 Otsitakse suvalisi inimesi, keda lisatakse vajutades nuppu "Add".
 
 ### Tulemused
-1. ...
-2. ......
+...
 
 ## Ülesanne 2
 1. Logi sisse kasutajaga "ingmar@liibert.ee" ja salasõnaga "ingmar".
-2.
+
+### Oodatav tulemus
+Pealehel logitakse sisse vastava kasutajaga sisestades andmed ja vajutades "Login".
+
+### Tulemused
+...
+## Ülesanne 3
+1. Vaata, kes on sinu kontaktid.
+2. Üks sinu kontaktidest ostis sulle 6.60 euro eest süüa. Lisa selle kohta võlg rakendusse.
+3. Muuda võla nime.
+4. Kustuta võlg ära.
+
+### Oodatav tulemus
+Liigutakse kontaktide alamlehele, et vaadata oma praeguseid kontakte. Seejärel minnakse kas pealehele või võlgade alamlehele, kust saab "+" märgi abil alustada uue võla lisamist. Võla maksjat ja saajat vahetatakse nooltega nupu abil. Võlg salvestatakse nupuga "Save". Võlga hakatakse muutma vajutades "Edit", muudetakse võla nime ning vajutatakse "Save". Võlg kustutatakse nupuga "Delete".
+
+### Tulemused
+...
+
+## Ülesanne 4
+1. Lähed 2 sõbraga päevasele reisile soome. Loo selle jaoks üritus.
+
+### Oodatav tulemus
+Uut üritust alustatakse kas pealehelt või ürituste vaatest "+" märgi abil.
+
+### Tulemused
+...
+
+## Ülesanne 5
+1. Päevasel reisil ostab üks sõpradest lõunasöögi. Kõigi toidu maksmus oli erinev. Lisa selle kohta arve üritusse.
+2. Sinu sõber ostab sulle trammipileti, sest sul endal pole raha. Lisa selle kohta arve üritusse. Pea meeles, et piletid maksavad teil sama palju.
+3. Lisa kolmas arve üritusse, kus sina ise ei osale, kuid maksid selle eest.
+4. Koosta üritusest võlad.
+
+### Oodatav tulemus
+Avatakse eelmises ülesandes loodud üritus pealehelt või ürituste vaatest, kui see pole veel lahti.
+Arveid sisestatakse vajutades nuppu "Add bill".
+Kui inimeste osalus arves on võrdne, kasutatakse nuppu "Divide sum".
+Arve salvestatakse nupuga "Save".
+Üritusest tekkivaid võlgasid vaadatakse nupuga "Close event...". Võlad tekitakse nupuga "Close event".
+
+### Tulemused
+...
