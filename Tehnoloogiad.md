@@ -1,4 +1,4 @@
-# Tehnoloogiad (Technology Stack)
+# Tehnoloogiad
 ## Back-end
 * Java 8 
 * Spring Boot
