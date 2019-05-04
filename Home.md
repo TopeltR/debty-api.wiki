@@ -1,6 +1,6 @@
 # Debty
 
-[http://debty-frontend.s3-website.eu-north-1.amazonaws.com/#/](Koduleht)
+[Koduleht](http://debty-frontend.s3-website.eu-north-1.amazonaws.com/#/)
 
 Näiteks kolm sõpra - Mari, Juss ja Mart - tahavad veeta õhtu väljas. Kinos ostab Mari kõigile piletid ja endale ja Jussile popcorni. Mart ostab endale ja Marile M&Me.
 
