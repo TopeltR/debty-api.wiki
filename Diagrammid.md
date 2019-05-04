@@ -23,3 +23,7 @@ Allpool on võimalik näha ära kõik klasside vahelised seosed.
 # Debt seosete diagramm
 
 ![Debt seosete diagramm](https://i.ibb.co/7jQcg8d/Debt-seosed.png)
+
+# Front-end vaadete diagramm
+
+![Front-end vaadete diagramm](https://imgur.com/OuqEqrW.png)
