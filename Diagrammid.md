@@ -8,4 +8,10 @@ Backendi ühendumine toimub üle JDBC draiveri. Järgnevalt on toodud andmebaasi
 
 # Entity diagramm
 
-![Entity diagram](https://i.imgur.com/3wjIFYK.png)
+Allpool on võimalik näha ära kõik klasside vahelised seosed.
+
+![Entity diagram](https://i.imgur.com/ESxIQ4G.png)
+
+# Service diagramm
+
+![Service diagram](https://i.imgur.com/0bkA5Kj.png)
