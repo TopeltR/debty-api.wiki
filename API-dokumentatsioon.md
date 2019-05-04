@@ -12,7 +12,7 @@ Debtybackend endpoint listing
 ## Endpoints
 ## contacts/accept/{toId}/{fromId}
 ## POST
-### acceptContactUsingPOST
+### acceptContact
 acceptContact
 
 ### Expected Response Types
@@ -47,7 +47,7 @@ acceptContact
 | None | None   |
 ## contacts/add/{userId}/{contactId}
 ## POST
-### addNewContactUsingPOST
+### addNewContact
 addNewContact
 
 ### Expected Response Types
@@ -114,7 +114,7 @@ getAllAvailableContacts
 | None | None   |
 ## contacts/incoming/{userId}
 ## GET
-### getAllIncomingContactsUsingGET
+### getAllIncomingContacts
 getAllIncomingContacts
 
 ### Expected Response Types
@@ -146,7 +146,7 @@ getAllIncomingContacts
 | None | None   |
 ## contacts/outgoing/{userId}
 ## GET
-### getAllOutgoingContactsUsingGET
+### getAllOutgoingContacts
 getAllOutgoingContacts
 
 ### Expected Response Types
@@ -178,7 +178,7 @@ getAllOutgoingContacts
 | None | None   |
 ## contacts/remove/{fromId}/{toId}
 ## DELETE
-### declineRequestUsingDELETE
+### declineRequest
 declineRequest
 
 ### Expected Response Types
@@ -211,7 +211,7 @@ declineRequest
 | None | None   |
 ## contacts/{userId}
 ## GET
-### getAllUserContactsUsingGET
+### getAllUserContacts
 getAllUserContacts
 
 ### Expected Response Types
@@ -243,7 +243,7 @@ getAllUserContacts
 | None | None   |
 ## contacts/{userId}/users
 ## GET
-### getAllUserContactsAsPeopleUsingGET
+### getAllUserContactsAsPeople
 getAllUserContactsAsPeople
 
 ### Expected Response Types
@@ -275,7 +275,7 @@ getAllUserContactsAsPeople
 | None | None   |
 ## debts
 ## POST
-### saveDebtUsingPOST
+### saveDebt
 saveDebt
 
 ### Expected Response Types
@@ -309,7 +309,7 @@ saveDebt
 | None | None   |
 ## debts/user/{userId}
 ## GET
-### getAllDebtsByUserIdUsingGET
+### getAllDebtsByUserId
 getAllDebtsByUserId
 
 ### Expected Response Types
@@ -341,7 +341,7 @@ getAllDebtsByUserId
 | None | None   |
 ## debts/user/{userId}/total
 ## GET
-### getTotalDebtBalanceUsingGET
+### getTotalDebtBalance
 getTotalDebtBalance
 
 ### Expected Response Types
@@ -373,7 +373,7 @@ getTotalDebtBalance
 | None | None   |
 ## debts/{id}
 ## GET
-### getDebtByIdUsingGET
+### getDebtById
 getDebtById
 
 ### Expected Response Types
@@ -404,7 +404,7 @@ getDebtById
 | ---- | ------ |
 | None | None   |
 ## DELETE
-### deleteDebtUsingDELETE
+### deleteDebt
 deleteDebt
 
 ### Expected Response Types
@@ -436,7 +436,7 @@ deleteDebt
 | None | None   |
 ## debts/{id}/accept/{isAccept}
 ## PUT
-### acceptDeclineDebtUsingPUT
+### acceptDeclineDebt
 acceptDeclineDebt
 
 ### Expected Response Types
@@ -471,7 +471,7 @@ acceptDeclineDebt
 | None | None   |
 ## debts/{id}/confirm
 ## PUT
-### confirmDebtUsingPUT
+### confirmDebt
 confirmDebt
 
 ### Expected Response Types
@@ -505,7 +505,7 @@ confirmDebt
 | None | None   |
 ## debts/{id}/pay
 ## PUT
-### payDebtUsingPUT
+### payDebt
 payDebt
 
 ### Expected Response Types
@@ -539,7 +539,7 @@ payDebt
 | None | None   |
 ## events
 ## POST
-### addEventUsingPOST
+### addEvent
 addEvent
 
 ### Expected Response Types
@@ -573,7 +573,7 @@ addEvent
 | None | None   |
 ## events/user/{userId}
 ## GET
-### getAllEventsByUserIdUsingGET
+### getAllEventsByUserId
 getAllEventsByUserId
 
 ### Expected Response Types
@@ -605,7 +605,7 @@ getAllEventsByUserId
 | None | None   |
 ## events/{eventId}/close
 ## POST
-### closeEventUsingPOST
+### closeEvent
 closeEvent
 
 ### Expected Response Types
@@ -639,7 +639,7 @@ closeEvent
 | None | None   |
 ## events/{eventId}/debts
 ## GET
-### getDistributedDebtCalculationUsingGET
+### getDistributedDebtCalculation
 getDistributedDebtCalculation
 
 ### Expected Response Types
@@ -671,7 +671,7 @@ getDistributedDebtCalculation
 | None | None   |
 ## events/{id}
 ## GET
-### getEventByIdUsingGET
+### getEventById
 getEventById
 
 ### Expected Response Types
@@ -702,7 +702,7 @@ getEventById
 | ---- | ------ |
 | None | None   |
 ## DELETE
-### deleteEventByIdUsingDELETE
+### deleteEventById
 deleteEventById
 
 ### Expected Response Types
@@ -734,7 +734,7 @@ deleteEventById
 | None | None   |
 ## events/{id}/bills
 ## POST
-### saveBillUsingPOST
+### saveBill
 saveBill
 
 ### Expected Response Types
@@ -769,7 +769,7 @@ saveBill
 | None | None   |
 ## events/{id}/bills/{billId}
 ## DELETE
-### deleteBillUsingDELETE
+### deleteBill
 deleteBill
 
 ### Expected Response Types
@@ -802,7 +802,7 @@ deleteBill
 | None | None   |
 ## users
 ## PUT
-### updateUserUsingPUT
+### updateUser
 updateUser
 
 ### Expected Response Types
@@ -836,7 +836,7 @@ updateUser
 | None | None   |
 ## users/email/{email}
 ## GET
-### getUserByEmailUsingGET
+### getUserByEmail
 getUserByEmail
 
 ### Expected Response Types
@@ -868,7 +868,7 @@ getUserByEmail
 | None | None   |
 ## users/id/{id}
 ## GET
-### getUserByIdUsingGET
+### getUserById
 getUserById
 
 ### Expected Response Types
@@ -900,7 +900,7 @@ getUserById
 | None | None   |
 ## users/loggedIn
 ## GET
-### getLoggedInUserUsingGET
+### getLoggedInUser
 getLoggedInUser
 
 ### Expected Response Types
@@ -932,7 +932,7 @@ getLoggedInUser
 | None | None   |
 ## users/register
 ## POST
-### registerUsingPOST
+### register
 register
 
 ### Expected Response Types
@@ -966,7 +966,7 @@ register
 | None | None   |
 ## users/signout
 ## POST
-### logoutDoUsingPOST
+### logoutDo
 logoutDo
 
 ### Expected Response Types
@@ -999,7 +999,7 @@ logoutDo
 | None | None   |
 ## users/{id}/bankAccount
 ## POST
-### addBankAccountForUserUsingPOST
+### addBankAccountForUser
 addBankAccountForUser
 
 ### Expected Response Types
