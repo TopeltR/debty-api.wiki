@@ -10,6 +10,8 @@
 * [Kasutajalood](https://github.com/TopeltR/debty-api/wiki/Kasutajalood)
 * [Tehnoloogiad](https://github.com/TopeltR/debty-api/wiki/Tehnoloogiad-(Technology-Stack))
 
+## Toote tutvustus
+
 Näiteks kolm sõpra - Mari, Juss ja Mart - tahavad veeta õhtu väljas. Kinos ostab Mari kõigile piletid ja endale ja Jussile popcorni. Mart ostab endale ja Marile M&Me.
 
 | Kes ostis?    | Kellele?      | Mida?      | Summa |
