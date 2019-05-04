@@ -15,3 +15,11 @@ Allpool on võimalik näha ära kõik klasside vahelised seosed.
 # Service diagramm
 
 ![Service diagram](https://i.imgur.com/0bkA5Kj.png)
+
+# Event seosete diagramm
+
+![Event seosete diagramm](https://ibb.co/Q8kBc2y)
+
+# Debt seosete diagramm
+
+![Debt seosete diagramm](https://ibb.co/ZGST7LV)
