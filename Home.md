@@ -16,3 +16,7 @@ Meie projektiidee on võla haldamiste rakendus, kus saab luua üritusi. Näiteks
 
 # Sisukord
 
+* [API dokumentatsioon](https://github.com/TopeltR/debty-api/wiki/API-dokumentatsioon)  
+* [Diagrammid](https://github.com/TopeltR/debty-api/wiki/Diagrammid)  
+* [Turvaanalüüs](https://github.com/TopeltR/debty-api/wiki/Turvaanal%C3%BC%C3%BCs)
+* [Kasutajalood](https://github.com/TopeltR/debty-api/wiki/Kasutajalood)
