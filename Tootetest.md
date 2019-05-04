@@ -36,20 +36,13 @@ Liigutakse kontaktide alamlehele, et vaadata oma praeguseid kontakte. Seejärel 
 
 ## Ülesanne 4
 1. Lähed 2 sõbraga päevasele reisile soome. Loo selle jaoks üritus.
+2. Päevasel reisil ostab üks sõpradest lõunasöögi. Kõigi toidu maksmus oli erinev. Lisa selle kohta arve üritusse.
+3. Sinu sõber ostab sulle trammipileti, sest sul endal pole raha. Lisa selle kohta arve üritusse. Pea meeles, et piletid maksavad teil sama palju.
+4. Lisa kolmas arve üritusse, kus sina ise ei osale, kuid maksid selle eest.
+5. Koosta üritusest võlad.
 
 ### Oodatav tulemus
 Uut üritust alustatakse kas pealehelt või ürituste vaatest "+" märgi abil.
-
-### Tulemused
-...
-
-## Ülesanne 5
-1. Päevasel reisil ostab üks sõpradest lõunasöögi. Kõigi toidu maksmus oli erinev. Lisa selle kohta arve üritusse.
-2. Sinu sõber ostab sulle trammipileti, sest sul endal pole raha. Lisa selle kohta arve üritusse. Pea meeles, et piletid maksavad teil sama palju.
-3. Lisa kolmas arve üritusse, kus sina ise ei osale, kuid maksid selle eest.
-4. Koosta üritusest võlad.
-
-### Oodatav tulemus
 Avatakse eelmises ülesandes loodud üritus pealehelt või ürituste vaatest, kui see pole veel lahti.
 Arveid sisestatakse vajutades nuppu "Add bill".
 Kui inimeste osalus arves on võrdne, kasutatakse nuppu "Divide sum".
@@ -59,7 +52,7 @@ Arve salvestatakse nupuga "Save".
 ### Tulemused
 ...
 
-## Ülesanne 6
+## Ülesanne 5
 1. Vaata kõiki oma võlgasid
 2. Leia üks võlg, mida sa pead maksma
 3. Kinnita võlg makstuks
