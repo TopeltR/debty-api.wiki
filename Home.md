@@ -1,5 +1,7 @@
 # Debty
 
+[Koduleht](http://debty-frontend.s3-website.eu-north-1.amazonaws.com/#/)
+
 ## Sisukord
 
 * [API dokumentatsioon](https://github.com/TopeltR/debty-api/wiki/API-dokumentatsioon)  
@@ -7,8 +9,6 @@
 * [Turvaanalüüs](https://github.com/TopeltR/debty-api/wiki/Turvaanal%C3%BC%C3%BCs)
 * [Kasutajalood](https://github.com/TopeltR/debty-api/wiki/Kasutajalood)
 * [Tehnoloogiad](https://github.com/TopeltR/debty-api/wiki/Tehnoloogiad-(Technology-Stack))
-
-[Koduleht](http://debty-frontend.s3-website.eu-north-1.amazonaws.com/#/)
 
 Näiteks kolm sõpra - Mari, Juss ja Mart - tahavad veeta õhtu väljas. Kinos ostab Mari kõigile piletid ja endale ja Jussile popcorni. Mart ostab endale ja Marile M&Me.
 
