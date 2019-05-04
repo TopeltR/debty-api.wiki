@@ -1,5 +1,5 @@
 ## Debty backend
-Debtybackend endpoint listing
+Debty backend endpoint listing
 
 ### About
 | Url                                                                                                             | Version        | Contact                     | Terms of Service        | License                                                                             |
