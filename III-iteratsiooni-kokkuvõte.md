@@ -16,7 +16,9 @@
   * Avalehel ja Navbaril märked võlgade juures, kui võlg ootab tegevust kasutaja poolt
   * Ürituste vaate disaini muutmine
     * Tabeli vaatest kaartide vaate loomine
+  * Kõige nunnum oli
   * Lehe faviconi muudatus
+
 * Rasmus
   * Continuous Integration/ Continuous Development valmis
   * Eraldiseisev PostgreSQL andmebaas
