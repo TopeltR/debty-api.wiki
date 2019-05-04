@@ -14,3 +14,5 @@ Ei? Meie ka ei oska….
 Meie projektiidee on võla haldamiste rakendus, kus saab luua üritusi. Näiteks, kui varasemalt oleksid meie kolm tegelast pidanud pikalt meeles pidama kulusid ja tšekke ning paberil arvutama täpseid summasid, siis nüüd on neil vaja koostada ainult meie rakenduses üritus, nimetame seda “Kinoõhtuks” ja  kanda sisse kulud nende loodud ürituse alla. Kui sõbrad on oma õhtuga ühele poole saanud, siis nad lõpetavad rakenduses ära ürituse ja rakendus tekitab neile kõigile omavahelised “võlaseosed”, mida on võimalik maksta vähem kui 3 minutiga. 
 
 
+# Sisukord
+
