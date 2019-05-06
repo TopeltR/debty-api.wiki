@@ -1,6 +1,8 @@
 ## A/A testimine
 Kasutajatele antakse samad testülesanded. Ootame samasuguseid tulemusi.
 
+Veebileht on http://debty-frontend.s3-website.eu-north-1.amazonaws.com/#/
+
 ## Ülesanne 1
 1. Registreeri uus kasutaja.
 2. Lisa uusi sõpru.
