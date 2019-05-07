@@ -3,7 +3,7 @@
 
 ### 3. ülesanne
 * Proovis kontaktide lehel klikkida inimeste peale
-* Ei saand aru, et pluss on klikitav debts lehel
+* Ei saanud aru, et pluss on klikitav debts lehel
 * From / to segadust tekitav, panna Debtor / receiver
 * Debt lehel võiks olla "Back" nupp, mis viib tagasi
 
