@@ -11,11 +11,11 @@
   * Võlgade ja ürituste ja avalehe vaatel algselt kuvatakse eelmisena laetud infot ja peale seda uuendatakse andmed. Saavutame sellega tulemuse, kus iga vaate laadimisel ei ole vaja küsida andmeid, vaid jooksvalt uuendatakse neid. 
   * Arve lisamisel ürituses saab nüüd kalkuleerida osakaaludest lõppsumma ja lõppsumma jagada osalejate vahel võrdselt.
 * Liine
+  * Ürituste ja võlgade kustutamise võimalus
   * Rakenduse turvalisuse suurendamine
   * Navbari disaini ümber tegemine
   * Avalehel ja Navbaril märked võlgade juures, kui võlg ootab tegevust kasutaja poolt
   * Ürituste vaate disaini muutmine
-    * Tabeli vaatest kaartide vaate loomine
   * Lehe faviconi muudatus
 
 * Rasmus
