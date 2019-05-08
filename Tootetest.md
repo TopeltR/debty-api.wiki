@@ -40,7 +40,7 @@ Liigutakse kontaktide alamlehele, et vaadata oma praeguseid kontakte. Seejärel 
 
 ### Tulemused
 **M 21**: Kasutajal polnud probleemi leida ülesse endal olemas olevad kontaktid. Kasutaja soovis teha võla lisamist "Debts" alamkategooriast, sest see tundus talle olles contacts lehel intuitiivsem. Võlga luues tõi kasutaja välja, et _from_ ja _to_ väljad on keerulised selles mõttes, et igal pool mujal on receiver ja payer. Soovitas hoida sarnast stiili ka antud juhul. Võla muutmisega kasutajal probleeme polnud. Kustutamisega oli samuti võimalik tegeleda.  
-**M 19**:Kasutaja eelistas lisada võlga pealehelt. Tõi samuti välja selles, et from ja to on natukene raskesti mõtestatavad võla mõistes. Muus osas probleeme ei tekinud.  
+**M 19**: Kasutaja eelistas lisada võlga pealehelt. Tõi samuti välja selles, et from ja to on natukene raskesti mõtestatavad võla mõistes. Muus osas probleeme ei tekinud.  
 **N 20**: Proovis alguses kontaktide lehel klikkida inimese peale, et talle võlga lisada. Seejärel suundus võlgade lehele, aga ei saanud alguses aru, et pluss märk seal on klikitav. Võla lisamisel ajasid from / to segadusse. Paremad oleks debtor / receiver.
 ## Ülesanne 4
 1. Lähed 2 sõbraga päevasele reisile soome. Loo selle jaoks üritus.
