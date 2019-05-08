@@ -1,9 +1,9 @@
 # Tehnoloogiad
 ## Back-end
 * Java 8 
-* Spring Boot
+* Spring Boot 2.1.2.RELEASE
 * Gradle (Ehitamiseks kasutame gradle wrapperit)
-* Lombok 
+* Lombok v0.25-2019.01
 * Postgres 10 (Lokaalseks arenduseks sobib ka H2, vajab konfigureerimist)
 
 ## Front-end
