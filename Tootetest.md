@@ -67,4 +67,4 @@ Nende hulgast valitakse üks väljaminev võlg ja avatakse see.
 Võla vaates vajutatakse nuppu "I have paid"
 
 ### Tulemus
-**M 21**: Kasutaja avas võlgade vaade "Debts" alamkategooriast.
+**M 21**: Kasutaja avas võlgade vaade "Debts" alamkategooriast. Kasutaja eelistas käsitsi võlgade leidmist, kuna neid polnud veel palju, kuid kinnitas, et suurema koguse juures tuleb filtreerimine kasulikuks. Lisaks uuris kasutaja veel pangalinkide kohta ning tõi välja, et selline lisa on hea kasutajatele. Kasutaja leidis ühe väljamineva võla endal ning pani selle makstuks. Küll aga avastas kasutaja, et enne"I have paid" nupu vajutamist oli total balance seis väiksem, kuid peale I have paid nupule vajutamist ei arvestatud makstud võlga maha.
