@@ -60,7 +60,7 @@ Arve salvestatakse nupuga "Save".
 ### Tulemused
 **M 21**: Kasutajale tundus jällegi intuitiivsem teha uut üritust events lehe alt. Navigeerides "Events" alamkategooriasse, leidis ta koheselt ülesse suure rohelise _+_ märgi, mille abil sai luua uut üritust. Ürituse avamiseks võttis ta kohe samuti "Events" kategooria lahti. Uurides, et miks mitte teha neid toiminguid läbi avalehe vastas ta, et avaleht on pigem kiireks navigeerimiseks ning hetkel tundus talle loogilisem käia läbi alamkategooriad. Kasutaja tõi välja uut võlga luues, et _calculate_ nupp võiks olla allpool _participant_ idest, sest see tundub tema jaoks loogilisem kui sai teada, mis vahe on _calculate_ ja _divide sum_ nupul. Võla loomisel tal probleeme ei tekinud ning sai samuti ta ka sulgeda üritust.  
 **M 19**: Kasutaja tegi pealehelt uue ürituse, lisas sinna alla inimesed. Billide lisamisel kasutajal probleeme ei tekinud aga samuti soovitas _calculate_ ja _divide sum_ nupul teha parema joonduse või seletuse juurde panna.  
-**N 20**: Arve lisamisel on _Calculate / Divide__nupud segased. Võiksid olla tema arvates ära vahetatud. Võiks olla rohkem infot, mida mingi nupp teeb või väli tähendab (nt. _Buyer_ väli). Ürituse sulgemine läks ootuspäraselt.
+**N 20**: Arve lisamisel on _Calculate / Divide_ nupud segased. Võiksid olla tema arvates ära vahetatud. Võiks olla rohkem infot, mida mingi nupp teeb või väli tähendab (nt. _Buyer_ väli). Ürituse sulgemine läks ootuspäraselt.
 
 ## Ülesanne 5
 1. Vaata kõiki oma võlgasid
