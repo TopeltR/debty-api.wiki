@@ -15,7 +15,7 @@ Otsitakse suvalisi inimesi, keda lisatakse vajutades nuppu "Add".
 
 ### Tulemused
 **M 21**: Kasutaja tegi endale konto, mille abil sai sisse logida. Peale selle liikus ülevalt navigatsiooniribalt "Contacts" peale, kust oli võimalik lisada suvaline inimene.  
-**M 19**: Kasutajale valmistas natukene segadust, et peaks otsima sõpru aga leiab kontaktid. Ülejäänud osa oli loogiline.
+**M 19**: Kasutajale valmistas natukene segadust, et peaks otsima sõpru aga leiab kontaktid. Ülejäänud osa oli loogiline.  
 **N 20**: Kasutaja arvas alguses, et kontaktid ja sõbrad on erinevad asjad. Ülejäänud oli ootuspärane.
 
 ## Ülesanne 2
@@ -26,7 +26,7 @@ Pealehel logitakse sisse vastava kasutajaga sisestades andmed ja vajutades "Logi
 
 ### Tulemused
 **M 21**: Kasutaja logis sisse antud kontoga ning nägi enda ees erinevaid üritusi ja võlgu. Kasutajal tekkis kohe huvi, ning tähelepanu äratasid rohelised CTA nupud.  
-**M 19**: Kasutaja logis sisse ilma probleemideta.
+**M 19**: Kasutaja logis sisse ilma probleemideta.  
 **N 20**: Kasutaja logis sisse ootuspäraselt.
 
 ## Ülesanne 3
@@ -59,7 +59,7 @@ Arve salvestatakse nupuga "Save".
 
 ### Tulemused
 **M 21**: Kasutajale tundus jällegi intuitiivsem teha uut üritust events lehe alt. Navigeerides "Events" alamkategooriasse, leidis ta koheselt ülesse suure rohelise _+_ märgi, mille abil sai luua uut üritust. Ürituse avamiseks võttis ta kohe samuti "Events" kategooria lahti. Uurides, et miks mitte teha neid toiminguid läbi avalehe vastas ta, et avaleht on pigem kiireks navigeerimiseks ning hetkel tundus talle loogilisem käia läbi alamkategooriad. Kasutaja tõi välja uut võlga luues, et calculate nupp võiks olla allpool participatindest, sest see tundub tema jaoks loogilisem kui sai teada, mis vahe on _calculate_ ja _divide sum_ nupul. Võla loomisel tal probleeme ei tekinud ning sai samuti ta ka sulgeda üritust.  
-**M 19**: Kasutaja tegi pealehelt uue ürituse, lisas sinna alla inimesed. Billide lisamisel kasutajal probleeme ei tekinud aga samuti soovitas _calculate_ ja _divide sum_ nupul teha parema joonduse või seletuse juurde panna.
+**M 19**: Kasutaja tegi pealehelt uue ürituse, lisas sinna alla inimesed. Billide lisamisel kasutajal probleeme ei tekinud aga samuti soovitas _calculate_ ja _divide sum_ nupul teha parema joonduse või seletuse juurde panna.  
 **N 20**: Add Billis on Calculate / Divide nupud segased. Võiksid olla tema arvates ära vahetatud. Võiks olla rohkem infot, mida mingi nupp teeb või väli tähendab (nt. Buyer väli). Ürituse sulgemine läks ootuspäraselt.
 
 ## Ülesanne 5
@@ -75,5 +75,5 @@ Võla vaates vajutatakse nuppu "I have paid"
 
 ### Tulemus
 **M 21**: Kasutaja avas võlgade vaade "Debts" alamkategooriast. Kasutaja eelistas käsitsi võlgade leidmist, kuna neid polnud veel palju, kuid kinnitas, et suurema koguse juures tuleb filtreerimine kasulikuks. Lisaks uuris kasutaja veel pangalinkide kohta ning tõi välja, et selline lisa on hea kasutajatele. Kasutaja leidis ühe väljamineva võla endal ning pani selle makstuks. Küll aga avastas kasutaja, et enne"I have paid" nupu vajutamist oli total balance seis väiksem, kuid peale I have paid nupule vajutamist ei arvestatud makstud võlga maha.  
-**M 19**: Kasutaja leidis "Debts" alamkategooriast ülesse oma võlad, peale mida sai ta panna märgitud makstuks selle. 
+**M 19**: Kasutaja leidis "Debts" alamkategooriast ülesse oma võlad, peale mida sai ta panna märgitud makstuks selle.  
 **N 20**: Kasutaja sai ülesandega ootuspäraselt hakkama.
