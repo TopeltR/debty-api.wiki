@@ -15,6 +15,7 @@ Otsitakse suvalisi inimesi, keda lisatakse vajutades nuppu "Add".
 
 ### Tulemused
 **M 21**: Kasutaja tegi endale konto, mille abil sai sisse logida. Peale selle liikus ülevalt navigatsiooniribalt "Contacts" peale, kust oli võimalik lisada suvaline inimene.  
+**M 19**: Kasutajale valmistas natukene segadust, et peaks otsima sõrpu aga leiab kontaktid. Ülejäänud osa oli loogiline.
 
 ## Ülesanne 2
 1. Logi sisse kasutajaga "ingmar@liibert.ee" ja salasõnaga "ingmar".
@@ -24,6 +25,7 @@ Pealehel logitakse sisse vastava kasutajaga sisestades andmed ja vajutades "Logi
 
 ### Tulemused
 **M 21**: Kasutaja logis sisse antud kontoga ning nägi enda ees erinevaid üritusi ja võlgu. Kasutajal tekkis kohe huvi, ning tähelepanu äratasid rohelised CTA nupud.  
+**M 19**: Kasutaja logis sisse ilma probleemideta.
 
 ## Ülesanne 3
 1. Vaata, kes on sinu kontaktid (olles sisse logitud Ingmari kontoga?).
@@ -36,7 +38,7 @@ Liigutakse kontaktide alamlehele, et vaadata oma praeguseid kontakte. Seejärel 
 
 ### Tulemused
 **M 21**: Kasutajal polnud probleemi leida ülesse endal olemas olevad kontaktid. Kasutaja soovis teha võla lisamist "Debts" alamkategooriast, sest see tundus talle olles contacts lehel intuitiivsem. Võlga luues tõi kasutaja välja, et _from_ ja _to_ väljad on keerulised selles mõttes, et igal pool mujal on receiver ja payer. Soovitas hoida sarnast stiili ka antud juhul. Soovis lisada võlga 6.60 euro eest aga reaalsuses sai sisestada kas 6 või 7. Võla muutmisega kasutajal probleeme polnud. Kustutamisega oli samuti võimalik tegeleda. 
-
+**M 19**:
 ## Ülesanne 4
 1. Lähed 2 sõbraga päevasele reisile soome. Loo selle jaoks üritus.
 2. Päevasel reisil ostab üks sõpradest lõunasöögi. Kõigi toidu maksmus oli erinev. Lisa selle kohta arve üritusse.
