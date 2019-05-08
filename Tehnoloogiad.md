@@ -10,5 +10,14 @@
 * Vue
 * BootstrapVue
 * FontAwesomeIcons
+* Amazon S3 (sisu serveerimine)
 
+## Andmebaas
+* Amazon RDS-is asuv PostgreSQL 10 versioon. Snapshot igal öösel.
+* Skeemi leiab diagrammidest
+
+## Server
+* Ubuntu 18.04 
+* Java 8
+* Network limitations ainult 8080 pordile. 
 
