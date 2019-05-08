@@ -39,9 +39,9 @@ Pealehel logitakse sisse vastava kasutajaga sisestades andmed ja vajutades "Logi
 Liigutakse kontaktide alamlehele, et vaadata oma praeguseid kontakte. Seejärel minnakse kas pealehele või võlgade alamlehele, kust saab "+" märgi abil alustada uue võla lisamist. Võla maksjat ja saajat vahetatakse nooltega nupu abil. Võlg salvestatakse nupuga "Save". Võlga hakatakse muutma vajutades "Edit", muudetakse võla nime ning vajutatakse "Save". Võlg kustutatakse nupuga "Delete".
 
 ### Tulemused
-**M 21**: Kasutajal polnud probleemi leida ülesse endal olemas olevad kontaktid. Kasutaja soovis teha võla lisamist "Debts" alamkategooriast, sest see tundus talle olles contacts lehel intuitiivsem. Võlga luues tõi kasutaja välja, et _from_ ja _to_ väljad on keerulised selles mõttes, et igal pool mujal on receiver ja payer. Soovitas hoida sarnast stiili ka antud juhul. Võla muutmisega kasutajal probleeme polnud. Kustutamisega oli samuti võimalik tegeleda.  
-**M 19**: Kasutaja eelistas lisada võlga pealehelt. Tõi samuti välja selles, et from ja to on natukene raskesti mõtestatavad võla mõistes. Muus osas probleeme ei tekinud.  
-**N 20**: Proovis alguses kontaktide lehel klikkida inimese peale, et talle võlga lisada. Seejärel suundus võlgade lehele, aga ei saanud alguses aru, et pluss märk seal on klikitav. Võla lisamisel ajasid from / to segadusse. Paremad oleks debtor / receiver.
+**M 21**: Kasutajal polnud probleemi leida ülesse endal olemas olevad kontaktid. Kasutaja soovis teha võla lisamist "Debts" alamkategooriast, sest see tundus talle olles contacts lehel intuitiivsem. Võlga luues tõi kasutaja välja, et _from_ ja _to_ väljad on keerulised selles mõttes, et igal pool mujal on receiver ja payer. Soovitas hoida sarnast stiili ka antud juhul. Võla muutmisega kasutajal probleeme polnud. Kustutamine oli samuti ootuspärane. 
+**M 19**: Kasutaja eelistas lisada võlga pealehelt. Tõi samuti välja selles, et __from__ ja __to__ on natukene raskesti mõtestatavad võla mõistes. Muus osas probleeme ei tekinud.  
+**N 20**: Proovis alguses kontaktide lehel klikkida inimese peale, et talle võlga lisada. Seejärel suundus võlgade lehele, aga ei saanud alguses aru, et pluss märk seal on klikitav. Võla lisamisel ajasid __from / to__ segadusse. Paremad oleks __debtor / receiver__.
 ## Ülesanne 4
 1. Lähed 2 sõbraga päevasele reisile soome. Loo selle jaoks üritus.
 2. Päevasel reisil ostab üks sõpradest lõunasöögi. Kõigi toidu maksmus oli erinev. Lisa selle kohta arve üritusse.
@@ -58,9 +58,9 @@ Arve salvestatakse nupuga "Save".
 Üritusest tekkivaid võlgasid vaadatakse nupuga "Close event...". Võlad tekitakse nupuga "Close event".
 
 ### Tulemused
-**M 21**: Kasutajale tundus jällegi intuitiivsem teha uut üritust events lehe alt. Navigeerides "Events" alamkategooriasse, leidis ta koheselt ülesse suure rohelise _+_ märgi, mille abil sai luua uut üritust. Ürituse avamiseks võttis ta kohe samuti "Events" kategooria lahti. Uurides, et miks mitte teha neid toiminguid läbi avalehe vastas ta, et avaleht on pigem kiireks navigeerimiseks ning hetkel tundus talle loogilisem käia läbi alamkategooriad. Kasutaja tõi välja uut võlga luues, et calculate nupp võiks olla allpool participatindest, sest see tundub tema jaoks loogilisem kui sai teada, mis vahe on _calculate_ ja _divide sum_ nupul. Võla loomisel tal probleeme ei tekinud ning sai samuti ta ka sulgeda üritust.  
+**M 21**: Kasutajale tundus jällegi intuitiivsem teha uut üritust events lehe alt. Navigeerides "Events" alamkategooriasse, leidis ta koheselt ülesse suure rohelise _+_ märgi, mille abil sai luua uut üritust. Ürituse avamiseks võttis ta kohe samuti "Events" kategooria lahti. Uurides, et miks mitte teha neid toiminguid läbi avalehe vastas ta, et avaleht on pigem kiireks navigeerimiseks ning hetkel tundus talle loogilisem käia läbi alamkategooriad. Kasutaja tõi välja uut võlga luues, et __calculate__ nupp võiks olla allpool __participant__idest, sest see tundub tema jaoks loogilisem kui sai teada, mis vahe on _calculate_ ja _divide sum_ nupul. Võla loomisel tal probleeme ei tekinud ning sai samuti ta ka sulgeda üritust.  
 **M 19**: Kasutaja tegi pealehelt uue ürituse, lisas sinna alla inimesed. Billide lisamisel kasutajal probleeme ei tekinud aga samuti soovitas _calculate_ ja _divide sum_ nupul teha parema joonduse või seletuse juurde panna.  
-**N 20**: Add Billis on Calculate / Divide nupud segased. Võiksid olla tema arvates ära vahetatud. Võiks olla rohkem infot, mida mingi nupp teeb või väli tähendab (nt. Buyer väli). Ürituse sulgemine läks ootuspäraselt.
+**N 20**: Arve lisamisel on __Calculate / Divide__ nupud segased. Võiksid olla tema arvates ära vahetatud. Võiks olla rohkem infot, mida mingi nupp teeb või väli tähendab (nt. __Buyer__ väli). Ürituse sulgemine läks ootuspäraselt.
 
 ## Ülesanne 5
 1. Vaata kõiki oma võlgasid
@@ -74,6 +74,6 @@ Nende hulgast valitakse üks väljaminev võlg ja avatakse see.
 Võla vaates vajutatakse nuppu "I have paid"
 
 ### Tulemus
-**M 21**: Kasutaja avas võlgade vaade "Debts" alamkategooriast. Kasutaja eelistas käsitsi võlgade leidmist, kuna neid polnud veel palju, kuid kinnitas, et suurema koguse juures tuleb filtreerimine kasulikuks. Lisaks uuris kasutaja veel pangalinkide kohta ning tõi välja, et selline lisa on hea kasutajatele. Kasutaja leidis ühe väljamineva võla endal ning pani selle makstuks. Küll aga avastas kasutaja, et enne"I have paid" nupu vajutamist oli total balance seis väiksem, kuid peale I have paid nupule vajutamist ei arvestatud makstud võlga maha.  
+**M 21**: Kasutaja avas võlgade vaade "Debts" alamkategooriast. Kasutaja eelistas käsitsi võlgade leidmist, kuna neid polnud veel palju, kuid kinnitas, et suurema koguse juures tuleb filtreerimine kasulikuks. Lisaks uuris kasutaja veel pangalinkide kohta ning tõi välja, et selline lisa on hea kasutajatele. Kasutaja leidis ühe väljamineva võla endal ning pani selle makstuks. Küll aga avastas kasutaja, et enne "I have paid" nupu vajutamist oli total balance seis väiksem, kuid peale I have paid nupule vajutamist ei arvestatud makstud võlga maha.  
 **M 19**: Kasutaja leidis "Debts" alamkategooriast ülesse oma võlad, peale mida sai ta panna märgitud makstuks selle.  
 **N 20**: Kasutaja sai ülesandega ootuspäraselt hakkama.
