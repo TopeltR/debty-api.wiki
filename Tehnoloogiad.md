@@ -21,3 +21,8 @@
 * Java 8
 * Network limitations ainult 8080 pordile. 
 
+## Deploy
+* Travis CI (travis-ci.org)
+* Backend otsene deploy
+* Frontend deploy käib läbi käsurea, sest pole ligipääsu IAM-ile. (AWS CLI credentials)
+
